@@ -7,7 +7,7 @@ This repository contains open hardware designs for Notecarriers and other Noteca
 |Item|Description|Contents|
 |---|---|---|
 |[Notecard](Notecard)|Device-to-cloud data pump|Dimensioned drawings and 3D models|
-|[Notecarrier A](Notecarrier-A)|Carrier for battery- and solar-powered wireless applications|Full electrical and mechanical design, plus KiCad|
+|[Notecarrier A](Notecarrier-A)|Carrier for battery- and solar-powered wireless applications|Full electrical and mechanical design, plus KiCad for v2.0 (the v2.3 KiCad port is incomplete)|
 |[Notecarrier CX](Notecarrier-CX)|Carrier with an onboard STM32L433 MCU|Full electrical and mechanical design, plus KiCad|
 |[Notecarrier F](Notecarrier-F)|Carrier for Adafruit Feather-compatible hosts|Full electrical and mechanical design, plus KiCad|
 |[Notecarrier Pi](Notecarrier-Pi)|Carrier with a Raspberry Pi-compatible hardware interface|Full electrical and mechanical design, plus KiCad|
