@@ -28,7 +28,7 @@ The other folders are laid out as the table says.
 | `Wireless for OPTA` | One 3D model (STEP). |
 | `3D Models for Enclosures` | Community enclosures (STL, STEP) for Notecarrier A and F. Not supported by Blues. |
 | `_Legacy Hardware` | Boards no longer sold. Don't start a new design from them. |
-| `_Tools` | Scripts that maintain the repository: KiCad validation, and a generated HTML copy of BOMs and schematics for search. |
+| `_Tools` | Scripts that maintain the repository: KiCad validation, and the searchable copies of BOMs and schematics below. |
 
 CAD formats differ by product, so check the product README:
 
@@ -42,6 +42,22 @@ CAD formats differ by product, so check the product README:
   port.
 - The ZIP of Gerbers in each revision is what was manufactured. Treat it as
   the authority over any KiCad port.
+
+## Searching BOMs and schematics
+
+[`_Tools/extract_for_rag/rag-extracted/`](https://github.com/blues/note-hardware/tree/master/_Tools/extract_for_rag/rag-extracted)
+holds a text copy of each board's BOMs and schematics, from the newest
+revision that has them. Each copy is an HTML page at its source file's path
+with `.html` added, such as `Cygnet/v1.2/Cygnet v1.2 BOM.xlsx.html`, and names
+that file. Search these before opening an XLSX, a schematic PDF or a
+`.kicad_sch` file.
+
+- BOM and KiCad pages are parsed from the files: parts, MPNs, footprints, and
+  the nets and labels of each sheet.
+- Schematic PDF pages are written by a vision model, page by page. Check a pin,
+  net or part number from one against the PDF before you rely on it.
+- Drawings, Gerbers, PCB layouts, 3D models, older revisions and
+  `_Legacy Hardware` have no copies. Use the source files.
 
 ## Datasheets and design guides
 
@@ -96,8 +112,6 @@ Use these for electrical limits, pinouts and layout rules:
 - Don't refill copper zones in a KiCad port that says to keep its zone fills.
 - Don't mix files from different revisions, such as the v1.3 BOM with the
   v1.5 Gerbers.
-- Don't rely on the HTML copies under `_Tools/extract_for_rag/rag-extracted/`.
-  They are generated from the design files and can lag them.
 - Don't promise that a community enclosure fits or is supported. Check it
   against the `Notecard` and carrier drawings.
 - Files are MIT licensed. Keep the copyright and license notice when you
