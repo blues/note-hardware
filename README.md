@@ -7,7 +7,7 @@ This repository contains open hardware designs for Notecarriers and other Noteca
 |Item|Description|Contents|
 |---|---|---|
 |[Notecard](Notecard)|Device-to-cloud data pump|Dimensioned drawings and 3D models|
-|[Notecarrier A](Notecarrier-A)|Carrier for battery- and solar-powered wireless applications|Full electrical and mechanical design, plus KiCad|
+|[Notecarrier A](Notecarrier-A)|Carrier for battery- and solar-powered wireless applications|Full electrical and mechanical design, plus KiCad for v2.0 (the v2.3 KiCad port is incomplete)|
 |[Notecarrier CX](Notecarrier-CX)|Carrier with an onboard STM32L433 MCU|Full electrical and mechanical design, plus KiCad|
 |[Notecarrier F](Notecarrier-F)|Carrier for Adafruit Feather-compatible hosts|Full electrical and mechanical design, plus KiCad|
 |[Notecarrier Pi](Notecarrier-Pi)|Carrier with a Raspberry Pi-compatible hardware interface|Full electrical and mechanical design, plus KiCad|
@@ -55,6 +55,29 @@ against the shipped fabrication packages.
 * [blues.com](https://blues.com)
 * [notehub.io](https://notehub.io)
 * [dev.blues.io](https://dev.blues.io)
+
+## Using with AI coding agents
+
+[AGENTS.md](AGENTS.md) tells AI coding agents what this repository holds, which
+datasheets and design guides to use, and mistakes to avoid. Agents read it
+automatically when they work inside a clone of this repository.
+
+If you copy one design into your own project, copy AGENTS.md with it and add
+this line to your project's `AGENTS.md`, pointing at wherever you saved the
+copy:
+
+    Before using the Blues hardware design files, follow @path/to/AGENTS.md
+
+Put a backslash before each space in the path: an unescaped space ends the
+path, and Claude Code skips a path it can't find without saying so.
+
+Claude Code loads the file when the session starts. Codex, Cursor and GitHub
+Copilot see the line as an instruction to read the file. If your project also
+has a `CLAUDE.md`, Claude Code reads it instead of `AGENTS.md`, so make sure it
+contains the line `@AGENTS.md`.
+
+For datasheet and design guide search, also connect the
+[Blues Expert MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/blues-expert-mcp/).
 
 ## Contributing
 
