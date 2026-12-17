@@ -129,9 +129,15 @@ Every J6 pin now matches the datasheet table. What changed:
   `100554_notecarrier-xsi.IntLib` does not contain `STARNOTEI-V3`. Its
   `AMPHENOL-75` M.2 symbol is the Notecard socket, so its Notecard names are
   correct and it is unchanged.
-- **Not yet updated**: the Altium schematic print
-  `../../SCH + BOM/Schematic Print/Schematic Prints.PDF` still shows the old
-  names on J6 (page 6). Re-export it from Altium to pick up the change.
+- **Altium schematic print**: page 6 of
+  `../../SCH + BOM/Schematic Print/Schematic Prints.PDF` now shows the 24
+  `NC<pin>` names. Altium was not available, so the labels were edited in the
+  PDF itself instead of re-exported. Each new label repeats the text encoding
+  Altium used for the NC labels already on J6, so its font, glyph spacing and
+  alignment match an Altium export. The overbars on pins 16 and 36 were
+  removed. The edit is a PDF incremental update, so the original export is
+  kept byte for byte at the start of the file, and every other page renders
+  identically.
 
 All validation gates were re-run and pass. DRC schematic parity confirms the
 board and schematic agree.

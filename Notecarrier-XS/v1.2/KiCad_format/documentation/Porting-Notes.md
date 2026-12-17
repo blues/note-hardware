@@ -164,7 +164,14 @@ re-plotted: `Notecarrier-XS-schematic.pdf`, and the Top Layer gerber in
 names. Every other gerber in the zip is unchanged. Every J6 pin now matches
 the datasheet table, and all validation gates were re-run and pass.
 
-**Not yet updated**: the published Altium schematic print
-`../../100426_notecarrier-xs_Rev-11.PDF` still shows Notecard names on 22 of
-these pins (page 6; it already shows `NC1`/`NC75`). The Altium source is not
-in this repository, so the print needs a re-export by whoever holds it.
+**Altium PDFs**: page 6 of the schematic print
+`../../100426_notecarrier-xs_Rev-11.PDF`, and of the assembly drawing
+`../../3000-789-002_Assembly-drawing.PDF` (which includes the schematic), now
+shows `NC<pin>` on the 22 pins (both already showed `NC1`/`NC75`). The Altium
+source is not in this repository, so the labels were edited in the PDFs
+themselves instead of re-exported. Each new label repeats the text encoding
+Altium used for the NC labels already on J6, so its font, glyph spacing and
+alignment match an Altium export. The overbars on pins 16 and 36 were
+removed. Each edit is a PDF incremental update, so the original export is
+kept byte for byte at the start of the file, and every other page renders
+identically.
