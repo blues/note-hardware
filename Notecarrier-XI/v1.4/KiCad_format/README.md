@@ -32,3 +32,4 @@ exclusions — see the porting notes.
 | Revision | Date | Author | Notes |
 |---|---|---|---|
 | A | 2026-07-30 | Blues Inc | Initial port of Notecarrier-XI v1.4 from Altium Designer sources, KiCad 9.0.9 |
+| B | 2026-12-17 | Blues Inc | Starnote connector J6: 24 pins the Starnote datasheets define as NC renamed from Notecard signal names to `NC<pin>` (already unconnected; no electrical change). The same fix is in `../Altium/`. See the Porting-Notes. |
