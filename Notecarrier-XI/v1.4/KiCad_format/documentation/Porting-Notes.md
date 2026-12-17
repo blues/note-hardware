@@ -98,3 +98,46 @@ Clearance 0.1499 mm (the board routes with 0.15 mm spacing), track
 | BOM vs `BOM-ActiveBOM.xlsx` | exact on refdes and part name. **MPNs are effectively unverified on this board**: the shipped ActiveBOM fills its `MPN` column for only 1 of 66 lines (`J9`), so there is nothing to compare the remaining parts against. The column mapping is correct — the source data simply does not carry them. |
 | Gerber raster diff vs `PCB + 3D + 2D/FAB/Gerber` | pads/tracks/planes match; deviations limited to the documented classes above |
 | KiCanvas / RAG extract | render + parse clean (after FAE-logo removal) |
+
+## Post-port correction: Starnote connector (J6) pin names (2026-12)
+
+The Starnote M.2 connector symbol (J6, `STARNOTEI-V3`) used Notecard pin
+names on 24 pins that the Starnote datasheets define as NC (the
+[Starnote for Iridium](https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-iridium/)
+and [Starnote for Skylo](https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo/)
+pin tables are identical). The board was already correct: all 24 pins are
+unconnected. They are now named `NC<pin>`, the convention the symbol already
+used for its other NC pins:
+
+1 XP_ENABLE, 8 SIM_VCC, 10 SIM_RST, 12 SIM_IO, 14 SIM_CLK, 16 ~SIM_PRESENT,
+20 VACT_GPS_OUT, 22 VACT_GPS_IN, 32 ALT_DFU_BOOT, 34 ALT_DFU_RESET,
+36 ~ALT_DFU_ACTIVE, 38 AUX_CHARGING, 40 SCL_P, 41 ALT_DFU_RX, 42 SDA_P,
+43 ALT_DFU_TX, 46 AUX1, 47 RTX, 48 AUX2, 49 CTX, 50 AUX3, 52 AUX4, 54 ATTN_P,
+75 XP_MODEM_VSEL.
+
+Every J6 pin now matches the datasheet table. What changed:
+
+- **KiCad**: the symbol library, the Starnote sheet, and the board's J6
+  unconnected-net names and pad pin functions (no copper change). Also
+  re-plotted: `Notecarrier-XI-schematic.pdf`, and the Top Layer gerber in
+  `manufacturing/Notecarrier-XI_RevA.zip`, whose X2 netlist comments carry
+  pin names. Every other gerber in the zip is unchanged.
+- **Altium**: J6 in `../../Altium/06_STARNOTE-CONNECTION.SchDoc` and
+  `STARNOTEI-V3` in `../../Altium/Notecarrier-XI_V4.IntLib`. Only the 24
+  pin-name records changed, and KiCad's Altium importer reads the edited
+  library back with only those names different.
+  `100554_notecarrier-xsi.IntLib` does not contain `STARNOTEI-V3`. Its
+  `AMPHENOL-75` M.2 symbol is the Notecard socket, so its Notecard names are
+  correct and it is unchanged.
+- **Altium schematic print**: page 6 of
+  `../../SCH + BOM/Schematic Print/Schematic Prints.PDF` now shows the 24
+  `NC<pin>` names. Altium was not available, so the labels were edited in the
+  PDF itself instead of re-exported. Each new label repeats the text encoding
+  Altium used for the NC labels already on J6, so its font, glyph spacing and
+  alignment match an Altium export. The overbars on pins 16 and 36 were
+  removed. The edit is a PDF incremental update, so the original export is
+  kept byte for byte at the start of the file, and every other page renders
+  identically.
+
+All validation gates were re-run and pass. DRC schematic parity confirms the
+board and schematic agree.

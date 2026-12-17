@@ -61,3 +61,10 @@ Altium sources are internal and are not part of this repository; the
 published v1.2 fabrication package (`../2200-914__2024-06-06.zip`), BOM
 (`../BOM-3000-789-002.xlsx`) and drawings in the parent folder remain the
 manufacturing ground truth for the shipped product.
+
+## Revision History
+
+| Revision | Date | Author | Notes |
+|---|---|---|---|
+| A | 2026-07-31 | Blues Inc | Initial port of Notecarrier-XS v1.2 from Altium Designer sources (post-v1.2 development state, see the disclaimer), KiCad 9.0.9 |
+| B | 2026-12-17 | Blues Inc | Starnote connector J6: pins the Starnote datasheets define as NC renamed from Notecard signal names to `NC<pin>` (already unconnected; no electrical change). J6 now has its own library symbol. See the Porting-Notes. |

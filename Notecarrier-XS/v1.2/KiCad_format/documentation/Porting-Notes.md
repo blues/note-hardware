@@ -132,3 +132,46 @@ Gates run by `_Tools/kicad_validation/run_all.py notecarrier-xs`
 The published fab package ships no ODB++/IPC-D-356 netlist, so the
 independent-netlist gate is replaced by the pad-to-net partition comparison
 against a fresh headless import of the source board.
+
+## Post-port correction: Starnote connector (J6) pin names (2026-12)
+
+The Starnote M.2 connector (J6) used Notecard pin names on pins that the
+Starnote datasheets define as NC (the
+[Starnote for Iridium](https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-iridium/)
+and [Starnote for Skylo](https://dev.blues.io/datasheets/starnote-datasheet/starnote-for-skylo/)
+pin tables are identical). The board was already correct: all of them are
+unconnected. They are now named `NC<pin>`, the convention the symbol already
+used for its other NC pins.
+
+In the source design J6 shares one library symbol with the Notecard socket
+J4, whose Notecard names are correct. The sheet copy of J6 already read
+`NC1`/`NC75` on pins 1 and 75, while the library symbol still read
+`XP_ENABLE`/`XP_MODEM_VSEL`. J6 now has its own library symbol,
+`root_0_AMPHENOL-75 - M-2 KEY E_13 STARNOTE_n21-p2.SchLib`, identical except
+for these 24 names:
+
+1 XP_ENABLE, 8 SIM_VCC, 10 SIM_RST, 12 SIM_IO, 14 SIM_CLK, 16 ~SIM_PRESENT,
+20 VACT_GPS_OUT, 22 VACT_GPS_IN, 32 ALT_DFU_BOOT, 34 ALT_DFU_RESET,
+36 ~ALT_DFU_ACTIVE, 38 AUX_CHARGING, 40 SCL_P, 41 ALT_DFU_RX, 42 SDA_P,
+43 ALT_DFU_TX, 46 AUX1, 47 RTX, 48 AUX2, 49 CTX, 50 AUX3, 52 AUX4, 54 ATTN_P,
+75 XP_MODEM_VSEL.
+
+On the Starnote sheet and the board, 22 of them changed (pins 1 and 75 were
+already `NC1`/`NC75` there). The board change is limited to J6
+unconnected-net names and pad pin functions; there is no copper change. Also
+re-plotted: `Notecarrier-XS-schematic.pdf`, and the Top Layer gerber in
+`manufacturing/Notecarrier-XS_RevA.zip`, whose X2 netlist comments carry pin
+names. Every other gerber in the zip is unchanged. Every J6 pin now matches
+the datasheet table, and all validation gates were re-run and pass.
+
+**Altium PDFs**: page 6 of the schematic print
+`../../100426_notecarrier-xs_Rev-11.PDF`, and of the assembly drawing
+`../../3000-789-002_Assembly-drawing.PDF` (which includes the schematic), now
+shows `NC<pin>` on the 22 pins (both already showed `NC1`/`NC75`). The Altium
+source is not in this repository, so the labels were edited in the PDFs
+themselves instead of re-exported. Each new label repeats the text encoding
+Altium used for the NC labels already on J6, so its font, glyph spacing and
+alignment match an Altium export. The overbars on pins 16 and 36 were
+removed. Each edit is a PDF incremental update, so the original export is
+kept byte for byte at the start of the file, and every other page renders
+identically.
