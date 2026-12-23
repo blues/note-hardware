@@ -16,242 +16,8 @@
 <h1>Notecarrier-XS — SCHEMATIC (v1.2)</h1>
 <p class="source">Source file: <a href="https://github.com/blues/note-hardware/blob/master/Notecarrier-XS/v1.2/100426_notecarrier-xs_Rev-11.PDF">Notecarrier-XS/v1.2/100426_notecarrier-xs_Rev-11.PDF</a></p>
 <h2>Page 1</h2>
-<h2>Cover Sheet — Module</h2>
-<ul>
-<li>Copyright: © 2023 Blues Inc.</li>
-<li>Module name: Notecarrier-XS</li>
-</ul>
-<h2>Cover Sheet — Index</h2>
-<table>
-<thead>
-<tr>
-<th>Index</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>01</td>
-<td>Cover</td>
-</tr>
-<tr>
-<td>02</td>
-<td>Block Diagram</td>
-</tr>
-<tr>
-<td>03</td>
-<td>IO Connectors</td>
-</tr>
-<tr>
-<td>04</td>
-<td>Notecard Connector</td>
-</tr>
-<tr>
-<td>05</td>
-<td>Power</td>
-</tr>
-<tr>
-<td>05</td>
-<td>Starnote Connector</td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Revision Block</h2>
-<table>
-<thead>
-<tr>
-<th>Rev. Proto.</th>
-<th>Rev. Prod.</th>
-<th>Date</th>
-<th>Description</th>
-<th># VAR</th>
-<th># BOM</th>
-<th># ECO</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>10</td>
-<td></td>
-<td>2024-04-19</td>
-<td>Initial prototype release</td>
-<td>1</td>
-<td>3000-771-001</td>
-<td></td>
-</tr>
-<tr>
-<td>11</td>
-<td></td>
-<td>2024-05-23</td>
-<td>Fixed standoff location, LED to 0R0</td>
-<td>1</td>
-<td>3000-789-001</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — List of Available Variants</h2>
-<table>
-<thead>
-<tr>
-<th># VAR</th>
-<th>Variant name</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Revision Format Explanation</h2>
-<table>
-<thead>
-<tr>
-<th>Rev. Proto.</th>
-<th>Rev. Prod.</th>
-<th>Date</th>
-<th>Description</th>
-<th># BOM</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>-</td>
-<td>-</td>
-<td>202y-mm-dd</td>
-<td>Development phase, date only</td>
-<td>-</td>
-</tr>
-<tr>
-<td>10</td>
-<td>-</td>
-<td>202y-mm-dd</td>
-<td>Prototyping phase, revision numeric</td>
-<td>3000-xxx-xxx</td>
-</tr>
-<tr>
-<td>-</td>
-<td>A</td>
-<td>202y-mm-dd</td>
-<td>Production phase, revision alphanumeric</td>
-<td>3000-xxx-xxx</td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Design Considerations</h2>
-<table>
-<thead>
-<tr>
-<th>Note Type</th>
-<th>Text</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>SOFTWARE CONFIG NOTE</td>
-<td>Contains important notes for software development.</td>
-</tr>
-<tr>
-<td>SOFTWARE CONFIG NOTE</td>
-<td>Things like: pin configuration, timing requirements, IC configuration etc.</td>
-</tr>
-<tr>
-<td>DESIGN NOTE</td>
-<td>Hardware notes</td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Board Support Components</h2>
-<table>
-<thead>
-<tr>
-<th>Reference</th>
-<th>Value/Part</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>FD1</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>FD2</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>FD3</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>FD4</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>FD5</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>FD6</td>
-<td>Fiducial / board support marker</td>
-</tr>
-<tr>
-<td>PCB1</td>
-<td>PCB; 2200-914</td>
-</tr>
-<tr>
-<td>DOC1</td>
-<td>HW-E; 100426</td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Board Support Notes</h2>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Note</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>FD1</td>
-<td>TOP</td>
-</tr>
-<tr>
-<td>FD2</td>
-<td>TOP</td>
-</tr>
-<tr>
-<td>FD3</td>
-<td>TOP</td>
-</tr>
-<tr>
-<td>FD4</td>
-<td>TOP</td>
-</tr>
-<tr>
-<td>FD5</td>
-<td>TOP</td>
-</tr>
-<tr>
-<td>FD6</td>
-<td>BOTTOM</td>
-</tr>
-<tr>
-<td>PCB1</td>
-<td>PCB</td>
-</tr>
-<tr>
-<td>DOC1</td>
-<td>HW-E</td>
-</tr>
-</tbody>
-</table>
-<h2>Cover Sheet — Title Block Notes</h2>
+<h2>Cover Sheet</h2>
+<h3>Title Block Notes</h3>
 <table>
 <thead>
 <tr>
@@ -260,6 +26,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Copyright</td>
+<td>Copyright © 2023 Blues Inc.</td>
+</tr>
+<tr>
+<td>Module name</td>
+<td>Notecarrier-XS</td>
+</tr>
 <tr>
 <td>Title</td>
 <td>01_COVER.SchDoc</td>
@@ -302,10 +76,211 @@
 </tr>
 </tbody>
 </table>
-<h2>Cover Sheet — Named Nets / Signals</h2>
-<p>No named nets or signals are visible on this page.</p>
+<h3>Sheet Index</h3>
+<table>
+<thead>
+<tr>
+<th>Index</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Cover</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Block Diagram</td>
+</tr>
+<tr>
+<td>03</td>
+<td>IO Connectors</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Notecard Connector</td>
+</tr>
+<tr>
+<td>05</td>
+<td>Power</td>
+</tr>
+<tr>
+<td>05</td>
+<td>Starnote Connector</td>
+</tr>
+</tbody>
+</table>
+<h2>Revision Block</h2>
+<h3>Revision History</h3>
+<table>
+<thead>
+<tr>
+<th>Rev. Proto.</th>
+<th>Rev. Prod.</th>
+<th>Date</th>
+<th>Description</th>
+<th># VAR</th>
+<th># BOM</th>
+<th># ECO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td></td>
+<td>2024-04-19</td>
+<td>Initial prototype release</td>
+<td>1</td>
+<td>3000-771-001</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td></td>
+<td>2024-05-23</td>
+<td>Fixed standoff location, LED to 0R0</td>
+<td>1</td>
+<td>3000-789-001</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>List of Available Variants</h3>
+<table>
+<thead>
+<tr>
+<th># VAR</th>
+<th>Variant name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Revision Format Explanation</h3>
+<table>
+<thead>
+<tr>
+<th>Rev. Proto.</th>
+<th>Rev. Prod.</th>
+<th>Date format</th>
+<th>Description</th>
+<th># BOM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>202y-mm-dd</td>
+<td>Development phase, date only</td>
+<td>-</td>
+</tr>
+<tr>
+<td>10</td>
+<td>-</td>
+<td>202y-mm-dd</td>
+<td>Prototyping phase, revision numeric</td>
+<td>3000-xxx-xxx</td>
+</tr>
+<tr>
+<td>-</td>
+<td>A</td>
+<td>202y-mm-dd</td>
+<td>Production phase, revision alphanumeric</td>
+<td>3000-xxx-xxx</td>
+</tr>
+</tbody>
+</table>
+<h2>Design Considerations</h2>
+<h3>Software Config Note</h3>
+<table>
+<thead>
+<tr>
+<th>Note type</th>
+<th>Text</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SOFTWARE CONFIG NOTE</td>
+<td>Contains important notes for software development.</td>
+</tr>
+<tr>
+<td>SOFTWARE CONFIG NOTE</td>
+<td>Things like: pin configuration, timing requirements, IC configuration etc.</td>
+</tr>
+</tbody>
+</table>
+<h3>Design Note</h3>
+<table>
+<thead>
+<tr>
+<th>Note type</th>
+<th>Text</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DESIGN NOTE</td>
+<td>Hardware notes</td>
+</tr>
+</tbody>
+</table>
+<h2>Board Support</h2>
+<h3>Components</h3>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Value/Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FD1</td>
+<td>Fiducial, TOP</td>
+</tr>
+<tr>
+<td>FD2</td>
+<td>Fiducial, TOP</td>
+</tr>
+<tr>
+<td>FD3</td>
+<td>Fiducial, TOP</td>
+</tr>
+<tr>
+<td>FD4</td>
+<td>Fiducial, TOP</td>
+</tr>
+<tr>
+<td>FD5</td>
+<td>Fiducial, BOTTOM</td>
+</tr>
+<tr>
+<td>FD6</td>
+<td>Fiducial, BOTTOM</td>
+</tr>
+<tr>
+<td>PCB1</td>
+<td>PCB, 2200-914</td>
+</tr>
+<tr>
+<td>DOC1</td>
+<td>HW-E, 100426</td>
+</tr>
+</tbody>
+</table>
+<h2>Named Nets / Signals</h2>
+<p>No named nets or signals are readable on this page.</p>
 <h2>Page 2</h2>
-<h2>Sheet Section: Block Diagram</h2>
+<h2>Sheet Section: Block Diagram Overview</h2>
 <h3>Components</h3>
 <table>
 <thead>
@@ -317,36 +292,36 @@
 <tbody>
 <tr>
 <td>USB C</td>
-<td>USB C</td>
+<td>USB C connector block</td>
 </tr>
 <tr>
 <td>BAT JST</td>
-<td>BAT JST</td>
+<td>Battery JST connector block</td>
 </tr>
 <tr>
 <td>LiPo Charger</td>
-<td>LiPo Charger</td>
+<td>LiPo charger block</td>
 </tr>
 <tr>
 <td>PIN HEADER</td>
-<td>PIN HEADER</td>
+<td>Pin header block</td>
 </tr>
 <tr>
 <td>Buck 3V3</td>
-<td>Buck 3V3</td>
+<td>Buck 3.3 V regulator block</td>
 </tr>
 <tr>
-<td>Notecard</td>
-<td>M.2 CONNECTOR KEY E</td>
+<td>M.2 CONNECTOR KEY E / Notecard</td>
+<td>M.2 Connector Key E for Notecard</td>
 </tr>
 <tr>
-<td>Starnote</td>
-<td>M.2 CONNECTOR KEY E</td>
+<td>M.2 CONNECTOR KEY E / Starnote</td>
+<td>M.2 Connector Key E for Starnote</td>
 </tr>
 </tbody>
 </table>
-<h2>Connector: USB C</h2>
-<h3>USB C Pin / Signal Mapping</h3>
+<h2>Sheet Section: USB C Connector</h2>
+<h3>USB C Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -359,20 +334,20 @@
 <tbody>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
+<td></td>
 <td>USB power to LiPo Charger</td>
 <td>+VUSB</td>
 </tr>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>USB power to PIN HEADER</td>
+<td></td>
+<td>USB power to Pin Header</td>
 <td>+VUSB</td>
 </tr>
 </tbody>
 </table>
-<h2>Connector: BAT JST</h2>
-<h3>BAT JST Pin / Signal Mapping</h3>
+<h2>Sheet Section: Battery JST Connector</h2>
+<h3>BAT JST Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -384,21 +359,21 @@
 </thead>
 <tbody>
 <tr>
-<td>Battery Power</td>
-<td>Not shown</td>
+<td>Power</td>
+<td></td>
 <td>Battery power to LiPo Charger</td>
 <td>+VBAT</td>
 </tr>
 <tr>
-<td>Battery Power</td>
-<td>Not shown</td>
-<td>Battery power to PIN HEADER</td>
+<td>Power</td>
+<td></td>
+<td>Battery power to Pin Header</td>
 <td>+VBAT</td>
 </tr>
 </tbody>
 </table>
-<h2>IC / Block: LiPo Charger</h2>
-<h3>LiPo Charger Pin / Signal Mapping</h3>
+<h2>Sheet Section: LiPo Charger</h2>
+<h3>LiPo Charger Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -411,130 +386,38 @@
 <tbody>
 <tr>
 <td>Power Input</td>
-<td>Not shown</td>
+<td></td>
 <td>USB input</td>
 <td>+VUSB</td>
 </tr>
 <tr>
 <td>Power Input</td>
-<td>Not shown</td>
+<td></td>
 <td>Battery input</td>
 <td>+VBAT</td>
 </tr>
 <tr>
 <td>Power Output</td>
-<td>Not shown</td>
-<td>Main output rail</td>
+<td></td>
+<td>Main supply output</td>
 <td>+VMAIN</td>
 </tr>
 <tr>
-<td>Control / Status</td>
-<td>Not shown</td>
-<td>Status output to Notecard</td>
+<td>Control / Interface</td>
+<td></td>
+<td>I2C interface</td>
+<td>I2C</td>
+</tr>
+<tr>
+<td>Status</td>
+<td></td>
+<td>Charger status</td>
 <td>STATUS</td>
 </tr>
-<tr>
-<td>I2C</td>
-<td>Not shown</td>
-<td>I2C connection to Notecard</td>
-<td>I2C</td>
-</tr>
 </tbody>
 </table>
-<h2>Connector: PIN HEADER</h2>
-<h3>PIN HEADER Pin / Signal Mapping</h3>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Power</td>
-<td>Not shown</td>
-<td>Battery rail</td>
-<td>+VBAT</td>
-</tr>
-<tr>
-<td>Power</td>
-<td>Not shown</td>
-<td>USB rail</td>
-<td>+VUSB</td>
-</tr>
-<tr>
-<td>Power</td>
-<td>Not shown</td>
-<td>Main rail</td>
-<td>+VMAIN</td>
-</tr>
-<tr>
-<td>Power</td>
-<td>Not shown</td>
-<td>I/O rail</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>GPS Power Control</td>
-<td>Not shown</td>
-<td>GPS active input to Notecard</td>
-<td>+VACT_GPS_IN</td>
-</tr>
-<tr>
-<td>GPS Power Control</td>
-<td>Not shown</td>
-<td>GPS active output from Notecard</td>
-<td>+VACT_GPS_OUT</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>I2C</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>UART</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>AUX_UART</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>AUX_GPIO</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>DFU</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>NRST</td>
-</tr>
-<tr>
-<td>Digital Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from Notecard</td>
-<td>ATTN</td>
-</tr>
-</tbody>
-</table>
-<h2>IC / Block: Buck 3V3</h2>
-<h3>Buck 3V3 Pin / Signal Mapping</h3>
+<h2>Sheet Section: Buck 3V3 Regulator</h2>
+<h3>Buck 3V3 Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -547,26 +430,20 @@
 <tbody>
 <tr>
 <td>Power Input</td>
-<td>Not shown</td>
-<td>Main rail input</td>
+<td></td>
+<td>Buck regulator input</td>
 <td>+VMAIN</td>
 </tr>
 <tr>
 <td>Power Output</td>
-<td>Not shown</td>
-<td>I/O rail output to Notecard</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>Power Output</td>
-<td>Not shown</td>
-<td>I/O rail output to PIN HEADER</td>
+<td></td>
+<td>3.3 V / IO supply output</td>
 <td>+VIO</td>
 </tr>
 </tbody>
 </table>
-<h2>Connector / Module: Notecard M.2 CONNECTOR KEY E</h2>
-<h3>Notecard M.2 CONNECTOR KEY E Pin / Signal Mapping</h3>
+<h2>Sheet Section: Pin Header</h2>
+<h3>PIN HEADER Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -579,104 +456,50 @@
 <tbody>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>Modem power input from main rail</td>
-<td>+VMODEM</td>
+<td></td>
+<td>USB power</td>
+<td>+VUSB</td>
 </tr>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>Modem power output to Starnote</td>
-<td>+VMODEM</td>
+<td></td>
+<td>Battery power</td>
+<td>+VBAT</td>
 </tr>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>I/O rail input from Buck 3V3</td>
+<td></td>
+<td>Main supply</td>
+<td>+VMAIN</td>
+</tr>
+<tr>
+<td>Power</td>
+<td></td>
+<td>IO supply</td>
 <td>+VIO</td>
 </tr>
 <tr>
-<td>Power</td>
-<td>Not shown</td>
-<td>I/O rail output to Starnote</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>Control / Status</td>
-<td>Not shown</td>
-<td>Status input from LiPo Charger</td>
-<td>STATUS</td>
-</tr>
-<tr>
-<td>I2C</td>
-<td>Not shown</td>
-<td>I2C connection to LiPo Charger</td>
-<td>I2C</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>I2C</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>UART</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>AUX_UART</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>AUX_GPIO</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>DFU</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>NRST</td>
-</tr>
-<tr>
-<td>PIN HEADER Interfaces</td>
-<td>Not shown</td>
-<td>Interface bus to/from PIN HEADER</td>
-<td>ATTN</td>
-</tr>
-<tr>
-<td>GPS Power Control</td>
-<td>Not shown</td>
-<td>GPS active input from PIN HEADER</td>
+<td>GPS Activity</td>
+<td></td>
+<td>GPS activity input</td>
 <td>+VACT_GPS_IN</td>
 </tr>
 <tr>
-<td>GPS Power Control</td>
-<td>Not shown</td>
-<td>GPS active output to PIN HEADER</td>
+<td>GPS Activity</td>
+<td></td>
+<td>GPS activity output</td>
 <td>+VACT_GPS_OUT</td>
 </tr>
 <tr>
-<td>Starnote Interface</td>
-<td>Not shown</td>
-<td>UART connection to Starnote</td>
-<td>UART</td>
+<td>Control / Interface</td>
+<td></td>
+<td>Combined control/interface bus</td>
+<td>I2C, UART, AUX_UART, AUX_GPIO, DFU, NRST, ATTN</td>
 </tr>
 </tbody>
 </table>
-<h2>Connector / Module: Starnote M.2 CONNECTOR KEY E</h2>
-<h3>Starnote M.2 CONNECTOR KEY E Pin / Signal Mapping</h3>
+<h2>Sheet Section: Notecard M.2 Connector Key E</h2>
+<h3>M.2 CONNECTOR KEY E / Notecard Pin/Signal Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -689,96 +512,142 @@
 <tbody>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>Modem power input from Notecard</td>
+<td></td>
+<td>Modem supply input</td>
 <td>+VMODEM</td>
 </tr>
 <tr>
 <td>Power</td>
-<td>Not shown</td>
-<td>I/O rail input from Notecard</td>
+<td></td>
+<td>IO supply input</td>
 <td>+VIO</td>
 </tr>
 <tr>
+<td>Control / Interface</td>
+<td></td>
+<td>I2C interface from LiPo Charger</td>
+<td>I2C</td>
+</tr>
+<tr>
+<td>Status</td>
+<td></td>
+<td>Status signal from LiPo Charger</td>
+<td>STATUS</td>
+</tr>
+<tr>
+<td>GPS Activity</td>
+<td></td>
+<td>GPS activity input from Pin Header</td>
+<td>+VACT_GPS_IN</td>
+</tr>
+<tr>
+<td>GPS Activity</td>
+<td></td>
+<td>GPS activity output to Pin Header</td>
+<td>+VACT_GPS_OUT</td>
+</tr>
+<tr>
+<td>Control / Interface</td>
+<td></td>
+<td>Combined control/interface bus to Pin Header</td>
+<td>I2C, UART, AUX_UART, AUX_GPIO, DFU, NRST, ATTN</td>
+</tr>
+<tr>
 <td>UART</td>
-<td>Not shown</td>
-<td>UART connection from Notecard</td>
+<td></td>
+<td>UART to Starnote</td>
 <td>UART</td>
 </tr>
 </tbody>
 </table>
-<h2>Named Nets / Signals</h2>
+<h2>Sheet Section: Starnote M.2 Connector Key E</h2>
+<h3>M.2 CONNECTOR KEY E / Starnote Pin/Signal Mapping</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Power</td>
+<td></td>
+<td>Modem supply from Notecard side</td>
+<td>+VMODEM</td>
+</tr>
+<tr>
+<td>Power</td>
+<td></td>
+<td>IO supply from Notecard side</td>
+<td>+VIO</td>
+</tr>
+<tr>
+<td>UART</td>
+<td></td>
+<td>UART from Notecard</td>
+<td>UART</td>
+</tr>
+</tbody>
+</table>
+<h2>Sheet Section: Named Nets and Signals</h2>
 <table>
 <thead>
 <tr>
 <th>Net/Signal</th>
-<th>Notes</th>
+<th>Description / Connection Shown</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>+VUSB</td>
-<td>USB power rail from USB C to LiPo Charger and PIN HEADER.</td>
+<td>USB power from USB C connector to LiPo Charger and Pin Header</td>
 </tr>
 <tr>
 <td>+VBAT</td>
-<td>Battery power rail from BAT JST to LiPo Charger and PIN HEADER.</td>
+<td>Battery power from BAT JST connector to LiPo Charger and Pin Header</td>
 </tr>
 <tr>
 <td>+VMAIN</td>
-<td>Main power rail from LiPo Charger; connected to Notecard, Buck 3V3, and PIN HEADER.</td>
+<td>Main supply from LiPo Charger; feeds Notecard modem supply path, Buck 3V3 input, and Pin Header</td>
 </tr>
 <tr>
 <td>+VMODEM</td>
-<td>Modem power rail connected to Notecard and Starnote.</td>
+<td>Modem supply routed to Notecard M.2 Connector Key E and onward to Starnote M.2 Connector Key E</td>
 </tr>
 <tr>
 <td>+VIO</td>
-<td>I/O power rail from Buck 3V3; connected to Notecard, Starnote, and PIN HEADER.</td>
+<td>IO supply from Buck 3V3; routed to Notecard M.2 Connector Key E, Starnote M.2 Connector Key E, and Pin Header</td>
 </tr>
 <tr>
 <td>+VACT_GPS_IN</td>
-<td>Signal between PIN HEADER and Notecard.</td>
+<td>GPS activity input signal from Pin Header to Notecard M.2 Connector Key E</td>
 </tr>
 <tr>
 <td>+VACT_GPS_OUT</td>
-<td>Signal between Notecard and PIN HEADER.</td>
+<td>GPS activity output signal from Notecard M.2 Connector Key E to Pin Header</td>
 </tr>
 <tr>
 <td>I2C</td>
-<td>Bus between Notecard and LiPo Charger; also included in bus between Notecard and PIN HEADER.</td>
+<td>I2C interface shown between LiPo Charger and Notecard M.2 Connector Key E; also included in combined Pin Header interface bus</td>
 </tr>
 <tr>
 <td>STATUS</td>
-<td>Status signal from LiPo Charger to Notecard.</td>
+<td>Status signal from LiPo Charger to Notecard M.2 Connector Key E</td>
 </tr>
 <tr>
 <td>UART</td>
-<td>Interface between Notecard and Starnote; also included in bus between Notecard and PIN HEADER.</td>
+<td>UART interface between Notecard M.2 Connector Key E and Starnote M.2 Connector Key E</td>
 </tr>
 <tr>
-<td>AUX_UART</td>
-<td>Included in bus between Notecard and PIN HEADER.</td>
-</tr>
-<tr>
-<td>AUX_GPIO</td>
-<td>Included in bus between Notecard and PIN HEADER.</td>
-</tr>
-<tr>
-<td>DFU</td>
-<td>Included in bus between Notecard and PIN HEADER.</td>
-</tr>
-<tr>
-<td>NRST</td>
-<td>Included in bus between Notecard and PIN HEADER.</td>
-</tr>
-<tr>
-<td>ATTN</td>
-<td>Included in bus between Notecard and PIN HEADER.</td>
+<td>I2C, UART, AUX_UART, AUX_GPIO, DFU, NRST, ATTN</td>
+<td>Combined control/interface bus between Notecard M.2 Connector Key E and Pin Header</td>
 </tr>
 </tbody>
 </table>
-<h2>Title Block Notes</h2>
+<h2>Sheet Section: Title Block and Notes</h2>
 <table>
 <thead>
 <tr>
@@ -834,6 +703,61 @@
 </tbody>
 </table>
 <h2>Page 3</h2>
+<h2>Sheet Notes and Title Block</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copyright</td>
+<td>Copyright © 2023 Blues Inc.</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>03_IO-CONNECTION.SchDoc</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>100426_notecarrier-xs.PrjPCB</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>Byte Lab Grupa d.o.o.</td>
+</tr>
+<tr>
+<td>Company address</td>
+<td>Medarska 69/1, 10000 Zagreb, Croatia</td>
+</tr>
+<tr>
+<td>Company website</td>
+<td>www.byte-lab.com</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>M. Marsic</td>
+</tr>
+<tr>
+<td>Acceptor</td>
+<td>J. Wiedey</td>
+</tr>
+<tr>
+<td>Sheet</td>
+<td>3 of 5</td>
+</tr>
+<tr>
+<td>Revision</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>A4</td>
+</tr>
+</tbody>
+</table>
 <h2>I/O Pin Headers &amp; Castellations</h2>
 <h3>Components</h3>
 <table>
@@ -868,97 +792,97 @@
 <tr>
 <td>Power</td>
 <td style="text-align: right;">1</td>
-<td>Header pin</td>
+<td>+VBAT</td>
 <td>+VBAT</td>
 </tr>
 <tr>
 <td>Power</td>
 <td style="text-align: right;">2</td>
-<td>Header pin</td>
+<td>+VUSB</td>
 <td>+VUSB</td>
 </tr>
 <tr>
 <td>Power</td>
 <td style="text-align: right;">3</td>
-<td>Header pin</td>
+<td>+VMAIN</td>
 <td>+VMAIN</td>
 </tr>
 <tr>
 <td>Power</td>
 <td style="text-align: right;">4</td>
-<td>Header pin</td>
+<td>+VIO</td>
 <td>+VIO</td>
 </tr>
 <tr>
 <td>Boot/Reset</td>
 <td style="text-align: right;">5</td>
-<td>Header pin</td>
+<td>BOOT</td>
 <td>BOOT</td>
 </tr>
 <tr>
 <td>Boot/Reset</td>
 <td style="text-align: right;">6</td>
-<td>Header pin</td>
+<td>NRST</td>
 <td>NRST</td>
 </tr>
 <tr>
-<td>Charging/Control</td>
+<td>AUX</td>
 <td style="text-align: right;">7</td>
-<td>Header pin</td>
+<td>AUX_NCHARGING</td>
 <td>AUX_NCHARGING</td>
 </tr>
 <tr>
-<td>Power Enable</td>
+<td>Power Control</td>
 <td style="text-align: right;">8</td>
-<td>Header pin</td>
+<td>VIO_EN</td>
 <td>VIO_EN</td>
 </tr>
 <tr>
-<td>GPS Power/Control</td>
+<td>GPS Power</td>
 <td style="text-align: right;">9</td>
-<td>Header pin</td>
+<td>+VACT_GPS_OUT</td>
 <td>+VACT_GPS_OUT</td>
 </tr>
 <tr>
-<td>GPS Power/Control</td>
+<td>GPS Power</td>
 <td style="text-align: right;">10</td>
-<td>Header pin</td>
+<td>+VACT_GPS_IN</td>
 <td>+VACT_GPS_IN</td>
 </tr>
 <tr>
 <td>Alternate DFU</td>
 <td style="text-align: right;">11</td>
-<td>Header pin</td>
+<td>ALT_DFU_IDLE</td>
 <td>ALT_DFU_IDLE</td>
 </tr>
 <tr>
 <td>Alternate DFU</td>
 <td style="text-align: right;">12</td>
-<td>Header pin</td>
+<td>ALT_DFU_NRESET</td>
 <td>ALT_DFU_NRESET</td>
 </tr>
 <tr>
 <td>Alternate DFU</td>
 <td style="text-align: right;">13</td>
-<td>Header pin</td>
+<td>ALT_DFU_BOOT</td>
 <td>ALT_DFU_BOOT</td>
 </tr>
 <tr>
 <td>Alternate DFU</td>
 <td style="text-align: right;">14</td>
-<td>Header pin</td>
+<td>ALT_DFU_TX</td>
 <td>ALT_DFU_TX</td>
 </tr>
 <tr>
 <td>Alternate DFU</td>
 <td style="text-align: right;">15</td>
-<td>Header pin</td>
+<td>ALT_DFU_RX</td>
 <td>ALT_DFU_RX</td>
 </tr>
 <tr>
 <td>Ground</td>
 <td style="text-align: right;">16</td>
-<td>Header pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
@@ -977,134 +901,101 @@
 <tr>
 <td>Ground</td>
 <td style="text-align: right;">1</td>
-<td>Header pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>AUX UART/Control</td>
+<td>AUX</td>
 <td style="text-align: right;">2</td>
-<td>Header pin</td>
+<td>AUX_TX</td>
 <td>AUX_TX</td>
 </tr>
 <tr>
-<td>AUX UART/Control</td>
+<td>AUX</td>
 <td style="text-align: right;">3</td>
-<td>Header pin</td>
+<td>AUX_RX</td>
 <td>AUX_RX</td>
 </tr>
 <tr>
-<td>AUX UART/Control</td>
+<td>AUX</td>
 <td style="text-align: right;">4</td>
-<td>Header pin</td>
+<td>AUX_EN</td>
 <td>AUX_EN</td>
 </tr>
 <tr>
-<td>AUX GPIO</td>
+<td>AUX</td>
 <td style="text-align: right;">5</td>
-<td>Header pin</td>
+<td>AUX4</td>
 <td>AUX4</td>
 </tr>
 <tr>
-<td>AUX GPIO</td>
+<td>AUX</td>
 <td style="text-align: right;">6</td>
-<td>Header pin</td>
+<td>AUX3</td>
 <td>AUX3</td>
 </tr>
 <tr>
-<td>AUX GPIO</td>
+<td>AUX</td>
 <td style="text-align: right;">7</td>
-<td>Header pin</td>
+<td>AUX2</td>
 <td>AUX2</td>
 </tr>
 <tr>
-<td>AUX GPIO</td>
+<td>AUX</td>
 <td style="text-align: right;">8</td>
-<td>Header pin</td>
+<td>AUX1</td>
 <td>AUX1</td>
 </tr>
 <tr>
 <td>Attention</td>
 <td style="text-align: right;">9</td>
-<td>Header pin</td>
+<td>ATTN</td>
 <td>ATTN</td>
 </tr>
 <tr>
-<td>UART/Console</td>
+<td>Serial</td>
 <td style="text-align: right;">10</td>
-<td>Header pin</td>
+<td>CTX</td>
 <td>CTX</td>
 </tr>
 <tr>
-<td>UART/Console</td>
+<td>Serial</td>
 <td style="text-align: right;">11</td>
-<td>Header pin</td>
+<td>RTX</td>
 <td>RTX</td>
 </tr>
 <tr>
-<td>Notecard UART</td>
+<td>Serial</td>
 <td style="text-align: right;">12</td>
-<td>Header pin</td>
-<td>NC_TX</td>
+<td>TX</td>
+<td>NC_TX / TX</td>
 </tr>
 <tr>
-<td>Notecard UART</td>
+<td>Serial</td>
 <td style="text-align: right;">13</td>
-<td>Header pin</td>
-<td>NC_RX</td>
+<td>RX</td>
+<td>NC_RX / RX</td>
 </tr>
 <tr>
 <td>I2C</td>
 <td style="text-align: right;">14</td>
-<td>Header pin</td>
+<td>SCL</td>
 <td>SCL</td>
 </tr>
 <tr>
 <td>I2C</td>
 <td style="text-align: right;">15</td>
-<td>Header pin</td>
+<td>SDA</td>
 <td>SDA</td>
 </tr>
 <tr>
 <td>Ground</td>
 <td style="text-align: right;">16</td>
-<td>Header pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h3>Named Nets/Signals in I/O Pin Headers &amp; Castellations</h3>
-<ul>
-<li>+VBAT</li>
-<li>+VUSB</li>
-<li>+VMAIN</li>
-<li>+VIO</li>
-<li>BOOT</li>
-<li>NRST</li>
-<li>AUX_NCHARGING</li>
-<li>VIO_EN</li>
-<li>+VACT_GPS_OUT</li>
-<li>+VACT_GPS_IN</li>
-<li>ALT_DFU_IDLE</li>
-<li>ALT_DFU_NRESET</li>
-<li>ALT_DFU_BOOT</li>
-<li>ALT_DFU_TX</li>
-<li>ALT_DFU_RX</li>
-<li>GND</li>
-<li>AUX_TX</li>
-<li>AUX_RX</li>
-<li>AUX_EN</li>
-<li>AUX4</li>
-<li>AUX3</li>
-<li>AUX2</li>
-<li>AUX1</li>
-<li>ATTN</li>
-<li>CTX</li>
-<li>RTX</li>
-<li>NC_TX</li>
-<li>NC_RX</li>
-<li>SCL</li>
-<li>SDA</li>
-</ul>
 <h2>ESLOV Connector</h2>
 <h3>Components</h3>
 <table>
@@ -1133,57 +1024,49 @@
 </thead>
 <tbody>
 <tr>
-<td>ESLOV Power</td>
+<td>Power</td>
 <td style="text-align: right;">1</td>
-<td>Connector pin</td>
+<td>+VESLOV</td>
 <td>+VESLOV</td>
 </tr>
 <tr>
-<td>ESLOV Attention</td>
+<td>Control</td>
 <td style="text-align: right;">2</td>
-<td>Connector pin</td>
+<td>ATTN</td>
 <td>ATTN</td>
 </tr>
 <tr>
-<td>ESLOV I2C</td>
+<td>I2C</td>
 <td style="text-align: right;">3</td>
-<td>Connector pin</td>
+<td>SCL</td>
 <td>SCL</td>
 </tr>
 <tr>
-<td>ESLOV I2C</td>
+<td>I2C</td>
 <td style="text-align: right;">4</td>
-<td>Connector pin</td>
+<td>SDA</td>
 <td>SDA</td>
 </tr>
 <tr>
-<td>ESLOV Ground</td>
+<td>Ground</td>
 <td style="text-align: right;">5</td>
-<td>Connector pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>ESLOV Mechanical</td>
+<td>Mechanical</td>
 <td style="text-align: right;">MP1</td>
-<td>Mounting pin</td>
+<td>MP1</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>ESLOV Mechanical</td>
+<td>Mechanical</td>
 <td style="text-align: right;">MP2</td>
-<td>Mounting pin</td>
+<td>MP2</td>
 <td>No connect</td>
 </tr>
 </tbody>
 </table>
-<h3>Named Nets/Signals in ESLOV Connector</h3>
-<ul>
-<li>+VESLOV</li>
-<li>ATTN</li>
-<li>SCL</li>
-<li>SDA</li>
-<li>GND</li>
-</ul>
 <h2>Mech Support Connector</h2>
 <h3>Components</h3>
 <table>
@@ -1214,25 +1097,25 @@
 <tr>
 <td>Mechanical Support</td>
 <td style="text-align: right;">1</td>
-<td>Header pin</td>
+<td>Pin 1</td>
 <td>No connect</td>
 </tr>
 <tr>
 <td>Mechanical Support</td>
 <td style="text-align: right;">2</td>
-<td>Header pin</td>
+<td>Pin 2</td>
 <td>No connect</td>
 </tr>
 <tr>
 <td>Mechanical Support</td>
 <td style="text-align: right;">3</td>
-<td>Header pin</td>
+<td>Pin 3</td>
 <td>No connect</td>
 </tr>
 <tr>
 <td>Mechanical Support</td>
 <td style="text-align: right;">4</td>
-<td>Header pin</td>
+<td>Pin 4</td>
 <td>No connect</td>
 </tr>
 </tbody>
@@ -1281,144 +1164,132 @@
 </thead>
 <tbody>
 <tr>
-<td>USB-C Power</td>
+<td>Power</td>
 <td>A4</td>
 <td>VBUS</td>
 <td>+VUSB</td>
 </tr>
 <tr>
-<td>USB-C Power</td>
+<td>Power</td>
 <td>A9</td>
 <td>VBUS</td>
 <td>+VUSB</td>
 </tr>
 <tr>
-<td>USB-C Configuration Channel</td>
-<td>A5</td>
-<td>CC1</td>
-<td>CC1 node to R1 5k1 to GND</td>
-</tr>
-<tr>
-<td>USB 2.0 Data</td>
-<td>A6</td>
-<td>D+</td>
-<td>USB_D_P</td>
-</tr>
-<tr>
-<td>USB 2.0 Data</td>
-<td>A7</td>
-<td>D-</td>
-<td>USB_D_N</td>
-</tr>
-<tr>
-<td>USB-C Sideband</td>
-<td>A8</td>
-<td>SBU1</td>
-<td>No connect</td>
-</tr>
-<tr>
-<td>USB-C Ground</td>
-<td>A1</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>USB-C Ground</td>
-<td>A12</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>USB-C Shield</td>
-<td>M</td>
-<td>M</td>
-<td>USB_SHIELD</td>
-</tr>
-<tr>
-<td>USB-C Power</td>
+<td>Power</td>
 <td>B4</td>
 <td>VBUS</td>
 <td>+VUSB</td>
 </tr>
 <tr>
-<td>USB-C Power</td>
+<td>Power</td>
 <td>B9</td>
 <td>VBUS</td>
 <td>+VUSB</td>
 </tr>
 <tr>
-<td>USB-C Configuration Channel</td>
-<td>B5</td>
-<td>CC2</td>
-<td>CC2 node to R2 5k1 to GND</td>
+<td>Configuration</td>
+<td>A5</td>
+<td>CC1</td>
+<td>CC1, pulled to GND through R1 5k1</td>
 </tr>
 <tr>
-<td>USB 2.0 Data</td>
+<td>Configuration</td>
+<td>B5</td>
+<td>CC2</td>
+<td>CC2, pulled to GND through R2 5k1</td>
+</tr>
+<tr>
+<td>USB Data</td>
+<td>A6</td>
+<td>D+</td>
+<td>USB_D_P</td>
+</tr>
+<tr>
+<td>USB Data</td>
 <td>B6</td>
 <td>D+</td>
 <td>USB_D_P</td>
 </tr>
 <tr>
-<td>USB 2.0 Data</td>
+<td>USB Data</td>
+<td>A7</td>
+<td>D-</td>
+<td>USB_D_N</td>
+</tr>
+<tr>
+<td>USB Data</td>
 <td>B7</td>
 <td>D-</td>
 <td>USB_D_N</td>
 </tr>
 <tr>
-<td>USB-C Sideband</td>
+<td>Sideband</td>
+<td>A8</td>
+<td>SBU1</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Sideband</td>
 <td>B8</td>
 <td>SBU2</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>USB-C Ground</td>
+<td>Ground</td>
+<td>A1</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Ground</td>
+<td>A12</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Ground</td>
 <td>B1</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>USB-C Ground</td>
+<td>Ground</td>
 <td>B12</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
+<tr>
+<td>Shield</td>
+<td>M</td>
+<td>M</td>
+<td>USB_SHIELD</td>
+</tr>
 </tbody>
 </table>
-<h3>Passive Connections in USB C Connector Block</h3>
+<h3>USB C Connector Notes</h3>
 <table>
 <thead>
 <tr>
-<th>Reference</th>
-<th>Value/Part</th>
+<th>Note</th>
+<th>Text</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>R1</td>
-<td>5k1 from P4 CC1 node to GND</td>
+<td>USB shield coupling</td>
+<td>USB_SHIELD is connected to GND through C1 10n/1000V and R3 1M.</td>
 </tr>
 <tr>
-<td>R2</td>
-<td>5k1 from P4 CC2 node to GND</td>
+<td>CC1 pulldown</td>
+<td>P4 CC1 is connected to GND through R1 5k1.</td>
 </tr>
 <tr>
-<td>C1</td>
-<td>10n/1000V between GND and USB_SHIELD</td>
-</tr>
-<tr>
-<td>R3</td>
-<td>1M between GND and USB_SHIELD</td>
+<td>CC2 pulldown</td>
+<td>P4 CC2 is connected to GND through R2 5k1.</td>
 </tr>
 </tbody>
 </table>
-<h3>Named Nets/Signals in USB C Connector</h3>
-<ul>
-<li>+VUSB</li>
-<li>USB_D_P</li>
-<li>USB_D_N</li>
-<li>GND</li>
-<li>USB_SHIELD</li>
-</ul>
 <h2>QWIIC Connector</h2>
 <h3>Components</h3>
 <table>
@@ -1447,42 +1318,46 @@
 </thead>
 <tbody>
 <tr>
-<td>QWIIC Ground</td>
+<td>Ground</td>
 <td style="text-align: right;">1</td>
-<td>Connector pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>QWIIC Power</td>
+<td>Power</td>
 <td style="text-align: right;">2</td>
-<td>Connector pin</td>
+<td>+VIO</td>
 <td>+VIO</td>
 </tr>
 <tr>
-<td>QWIIC I2C</td>
+<td>I2C</td>
 <td style="text-align: right;">3</td>
-<td>Connector pin</td>
+<td>SDA</td>
 <td>SDA</td>
 </tr>
 <tr>
-<td>QWIIC I2C</td>
+<td>I2C</td>
 <td style="text-align: right;">4</td>
-<td>Connector pin</td>
+<td>SCL</td>
 <td>SCL</td>
 </tr>
 </tbody>
 </table>
-<h3>Design Note</h3>
-<ul>
-<li>The I2C bus is pulled up by the Notecard.</li>
-</ul>
-<h3>Named Nets/Signals in QWIIC Connector</h3>
-<ul>
-<li>GND</li>
-<li>+VIO</li>
-<li>SDA</li>
-<li>SCL</li>
-</ul>
+<h3>QWIIC Connector Notes</h3>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Text</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design note</td>
+<td>The I2C bus is pulled up by the Notecard.</td>
+</tr>
+</tbody>
+</table>
 <h2>Battery Connector</h2>
 <h3>Components</h3>
 <table>
@@ -1511,148 +1386,206 @@
 </thead>
 <tbody>
 <tr>
-<td>Battery Mechanical</td>
+<td>Mechanical</td>
 <td style="text-align: right;">M</td>
-<td>Mechanical pin</td>
+<td>M</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>Battery Power</td>
+<td>Battery</td>
 <td style="text-align: right;">1</td>
-<td>Connector pin</td>
+<td>+VBAT</td>
 <td>+VBAT</td>
 </tr>
 <tr>
-<td>Battery Ground</td>
+<td>Battery</td>
 <td style="text-align: right;">2</td>
-<td>Connector pin</td>
+<td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h3>Design Note</h3>
-<ul>
-<li>Li-Po Battery</li>
-<li>3.3V - 4.2V</li>
-</ul>
-<h3>Named Nets/Signals in Battery Connector</h3>
-<ul>
-<li>+VBAT</li>
-<li>GND</li>
-</ul>
-<h2>Title Block and Sheet Notes</h2>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Copyright</td>
-<td>Copyright © 2023 Blues Inc.</td>
-</tr>
-<tr>
-<td>Title</td>
-<td>03_IO-CONNECTION.SchDoc</td>
-</tr>
-<tr>
-<td>Project</td>
-<td>100426_notecarrier-xs.PrjPCB</td>
-</tr>
-<tr>
-<td>Company</td>
-<td>Byte Lab Grupa d.o.o.</td>
-</tr>
-<tr>
-<td>Company address</td>
-<td>Medarska 69/1, 10000 Zagreb, Croatia</td>
-</tr>
-<tr>
-<td>Company website</td>
-<td>www.byte-lab.com</td>
-</tr>
-<tr>
-<td>Author</td>
-<td>M. Marsic</td>
-</tr>
-<tr>
-<td>Acceptor</td>
-<td>J. Wiedey</td>
-</tr>
-<tr>
-<td>Sheet</td>
-<td>3 of 5</td>
-</tr>
-<tr>
-<td>Rev</td>
-<td>11</td>
-</tr>
-<tr>
-<td>Format</td>
-<td>A4</td>
-</tr>
-</tbody>
-</table>
-<h2>Page 4</h2>
-<h2>Sheet Notes and Title Block</h2>
+<h3>Battery Connector Notes</h3>
 <table>
 <thead>
 <tr>
 <th>Note</th>
-<th>Value</th>
+<th>Text</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Copyright</td>
-<td>Copyright © 2023 Blues Inc.</td>
-</tr>
-<tr>
-<td>Title</td>
-<td>04_NOTECARD-CONNECTION.SchDoc</td>
-</tr>
-<tr>
-<td>Project</td>
-<td>100426_notecarrier-xs.PrjPCB</td>
-</tr>
-<tr>
-<td>Company</td>
-<td>Byte Lab Grupa d.o.o.</td>
-</tr>
-<tr>
-<td>Company address</td>
-<td>Medarska 69/1, 10000 Zagreb, Croatia</td>
-</tr>
-<tr>
-<td>Company website</td>
-<td>www.byte-lab.com</td>
-</tr>
-<tr>
-<td>Author</td>
-<td>M. Marsic</td>
-</tr>
-<tr>
-<td>Acceptor</td>
-<td>J. Wiedey</td>
-</tr>
-<tr>
-<td>Sheet</td>
-<td>4 of 5</td>
-</tr>
-<tr>
-<td>Rev</td>
-<td>11</td>
-</tr>
-<tr>
-<td>Format</td>
-<td>A4</td>
+<td>Design note</td>
+<td>Li-Po Battery 3.3V - 4.2V</td>
 </tr>
 </tbody>
 </table>
+<h2>Named Nets and Signals</h2>
+<table>
+<thead>
+<tr>
+<th>Net/Signal</th>
+<th>Seen In</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+VBAT</td>
+<td>P1 pin 1; J3 pin 1</td>
+</tr>
+<tr>
+<td>+VUSB</td>
+<td>P1 pin 2; P4 VBUS pins A4, A9, B4, B9</td>
+</tr>
+<tr>
+<td>+VMAIN</td>
+<td>P1 pin 3</td>
+</tr>
+<tr>
+<td>+VIO</td>
+<td>P1 pin 4; J2 pin 2</td>
+</tr>
+<tr>
+<td>BOOT</td>
+<td>P1 pin 5</td>
+</tr>
+<tr>
+<td>NRST</td>
+<td>P1 pin 6</td>
+</tr>
+<tr>
+<td>AUX_NCHARGING</td>
+<td>P1 pin 7</td>
+</tr>
+<tr>
+<td>VIO_EN</td>
+<td>P1 pin 8</td>
+</tr>
+<tr>
+<td>+VACT_GPS_OUT</td>
+<td>P1 pin 9</td>
+</tr>
+<tr>
+<td>+VACT_GPS_IN</td>
+<td>P1 pin 10</td>
+</tr>
+<tr>
+<td>ALT_DFU_IDLE</td>
+<td>P1 pin 11</td>
+</tr>
+<tr>
+<td>ALT_DFU_NRESET</td>
+<td>P1 pin 12</td>
+</tr>
+<tr>
+<td>ALT_DFU_BOOT</td>
+<td>P1 pin 13</td>
+</tr>
+<tr>
+<td>ALT_DFU_TX</td>
+<td>P1 pin 14</td>
+</tr>
+<tr>
+<td>ALT_DFU_RX</td>
+<td>P1 pin 15</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>P1 pin 16; P2 pins 1 and 16; P3 pin 5; P4 GND pins; J2 pin 1; J3 pin 2</td>
+</tr>
+<tr>
+<td>AUX_TX</td>
+<td>P2 pin 2</td>
+</tr>
+<tr>
+<td>AUX_RX</td>
+<td>P2 pin 3</td>
+</tr>
+<tr>
+<td>AUX_EN</td>
+<td>P2 pin 4</td>
+</tr>
+<tr>
+<td>AUX4</td>
+<td>P2 pin 5</td>
+</tr>
+<tr>
+<td>AUX3</td>
+<td>P2 pin 6</td>
+</tr>
+<tr>
+<td>AUX2</td>
+<td>P2 pin 7</td>
+</tr>
+<tr>
+<td>AUX1</td>
+<td>P2 pin 8</td>
+</tr>
+<tr>
+<td>ATTN</td>
+<td>P2 pin 9; P3 pin 2</td>
+</tr>
+<tr>
+<td>CTX</td>
+<td>P2 pin 10</td>
+</tr>
+<tr>
+<td>RTX</td>
+<td>P2 pin 11</td>
+</tr>
+<tr>
+<td>TX</td>
+<td>P2 pin 12 port label</td>
+</tr>
+<tr>
+<td>RX</td>
+<td>P2 pin 13 port label</td>
+</tr>
+<tr>
+<td>NC_TX</td>
+<td>P2 pin 12 net label</td>
+</tr>
+<tr>
+<td>NC_RX</td>
+<td>P2 pin 13 net label</td>
+</tr>
+<tr>
+<td>SCL</td>
+<td>P2 pin 14; P3 pin 3; J2 pin 4</td>
+</tr>
+<tr>
+<td>SDA</td>
+<td>P2 pin 15; P3 pin 4; J2 pin 3</td>
+</tr>
+<tr>
+<td>+VESLOV</td>
+<td>P3 pin 1</td>
+</tr>
+<tr>
+<td>USB_D_P</td>
+<td>P4 D+ pins A6 and B6</td>
+</tr>
+<tr>
+<td>USB_D_N</td>
+<td>P4 D- pins A7 and B7</td>
+</tr>
+<tr>
+<td>USB_SHIELD</td>
+<td>P4 M shield pin</td>
+</tr>
+<tr>
+<td>CC1</td>
+<td>P4 pin A5, pulled to GND through R1 5k1</td>
+</tr>
+<tr>
+<td>CC2</td>
+<td>P4 pin B5, pulled to GND through R2 5k1</td>
+</tr>
+</tbody>
+</table>
+<h2>Page 4</h2>
 <h2>Notecard Connector</h2>
-<h3>Notecard Connector Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -1663,7 +1596,7 @@
 <tbody>
 <tr>
 <td>J4</td>
-<td>MQT420E01001</td>
+<td>MDT420E01001</td>
 </tr>
 <tr>
 <td>R4</td>
@@ -1727,7 +1660,7 @@
 <tr>
 <td>SIM</td>
 <td style="text-align: right;">16</td>
-<td>SIM_IPRESENT</td>
+<td>SIM_NPRESENT</td>
 <td>SIM_NPRESENT</td>
 </tr>
 <tr>
@@ -1737,55 +1670,55 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>GPS power</td>
+<td>GPS Power</td>
 <td style="text-align: right;">20</td>
 <td>VACT_GPS_OUT</td>
 <td>+VACT_GPS_OUT</td>
 </tr>
 <tr>
-<td>GPS power</td>
+<td>GPS Power</td>
 <td style="text-align: right;">22</td>
 <td>VACT_GPS_IN</td>
 <td>+VACT_GPS_IN</td>
 </tr>
 <tr>
-<td>ALT_DFU</td>
+<td>DFU / Control</td>
 <td style="text-align: right;">32</td>
 <td>ALT_DFU_BOOT</td>
 <td>ALT_DFU_BOOT</td>
 </tr>
 <tr>
-<td>ALT_DFU</td>
+<td>DFU / Control</td>
 <td style="text-align: right;">34</td>
 <td>ALT_DFU_RESET</td>
 <td>ALT_DFU_NRESET</td>
 </tr>
 <tr>
-<td>ALT_DFU</td>
+<td>DFU / Control</td>
 <td style="text-align: right;">36</td>
 <td>ALT_DFU_ACTIVE</td>
 <td>ALT_DFU_IDLE</td>
 </tr>
 <tr>
-<td>Charging</td>
+<td>Charge / I2C</td>
 <td style="text-align: right;">38</td>
 <td>AUX_CHARGING</td>
 <td>AUX_NCHARGING</td>
 </tr>
 <tr>
-<td>I2C</td>
+<td>Charge / I2C</td>
 <td style="text-align: right;">40</td>
 <td>SCL_P</td>
 <td>SCL</td>
 </tr>
 <tr>
-<td>I2C</td>
+<td>Charge / I2C</td>
 <td style="text-align: right;">42</td>
 <td>SDA_P</td>
 <td>SDA</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">44</td>
 <td>NC44</td>
 <td>No connect</td>
@@ -1851,37 +1784,37 @@
 <td>NC_TX</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">66</td>
 <td>NC66</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">68</td>
 <td>NC68</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>Modem power</td>
+<td>Modem Power</td>
 <td style="text-align: right;">70</td>
 <td>VMODEM_P</td>
 <td>+VMODEM</td>
 </tr>
 <tr>
-<td>Modem power</td>
+<td>Modem Power</td>
 <td style="text-align: right;">72</td>
 <td>VMODEM_P</td>
 <td>+VMODEM</td>
 </tr>
 <tr>
-<td>Modem power</td>
+<td>Modem Power</td>
 <td style="text-align: right;">74</td>
 <td>VMODEM_P</td>
 <td>+VMODEM</td>
 </tr>
 <tr>
-<td>Enable</td>
+<td>Control</td>
 <td style="text-align: right;">1</td>
 <td>XP_ENABLE</td>
 <td>No connect</td>
@@ -1917,37 +1850,37 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>USB power</td>
+<td>USB Power</td>
 <td style="text-align: right;">13</td>
 <td>VUSB</td>
 <td>+VUSB</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">15</td>
 <td>NC15</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">17</td>
 <td>NC17</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">19</td>
 <td>NC19</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">21</td>
 <td>NC21</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">23</td>
 <td>NC23</td>
 <td>No connect</td>
@@ -1959,13 +1892,13 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">35</td>
 <td>NC35</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">37</td>
 <td>NC37</td>
 <td>No connect</td>
@@ -1977,13 +1910,13 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>ALT_DFU</td>
+<td>DFU UART</td>
 <td style="text-align: right;">41</td>
 <td>ALT_DFU_RX</td>
 <td>ALT_DFU_RX</td>
 </tr>
 <tr>
-<td>ALT_DFU</td>
+<td>DFU UART</td>
 <td style="text-align: right;">43</td>
 <td>ALT_DFU_TX</td>
 <td>ALT_DFU_TX</td>
@@ -2013,13 +1946,13 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">53</td>
 <td>NC53</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">55</td>
 <td>NC55</td>
 <td>No connect</td>
@@ -2031,37 +1964,37 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">59</td>
 <td>NC59</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">61</td>
 <td>NC61</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">63</td>
 <td>NC63</td>
 <td>No connect</td>
 </tr>
 <tr>
-<td>Boot/reset</td>
+<td>Boot / Reset</td>
 <td style="text-align: right;">65</td>
 <td>BOOT</td>
 <td>BOOT</td>
 </tr>
 <tr>
-<td>Boot/reset</td>
+<td>Boot / Reset</td>
 <td style="text-align: right;">67</td>
 <td>RST</td>
 <td>NRST</td>
 </tr>
 <tr>
-<td>No connect</td>
+<td>No Connect</td>
 <td style="text-align: right;">69</td>
 <td>NC69</td>
 <td>No connect</td>
@@ -2079,130 +2012,167 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>Modem select</td>
+<td>Control</td>
 <td style="text-align: right;">75</td>
 <td>XP_MODEM_VSEL</td>
 <td>No connect</td>
 </tr>
 </tbody>
 </table>
-<h3>Notecard Connector Named Nets and Signals</h3>
+<h3>Notecard Connector Named Nets / Signals</h3>
 <table>
 <thead>
 <tr>
 <th>Net/Signal</th>
+<th>Notes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>+VIO</td>
+<td>Connected to J4 pins 2 and 4</td>
 </tr>
 <tr>
 <td>GND</td>
+<td>Multiple J4 ground pins</td>
 </tr>
 <tr>
 <td>SIM_VCC</td>
+<td>J4 SIM interface</td>
 </tr>
 <tr>
 <td>SIM_RST</td>
+<td>J4 SIM interface</td>
 </tr>
 <tr>
 <td>SIM_IO</td>
+<td>J4 SIM interface</td>
 </tr>
 <tr>
 <td>SIM_CLK</td>
+<td>J4 SIM interface</td>
 </tr>
 <tr>
 <td>SIM_NPRESENT</td>
+<td>J4 SIM interface</td>
 </tr>
 <tr>
 <td>+VACT_GPS_OUT</td>
+<td>J4 GPS active output; connected near R4</td>
 </tr>
 <tr>
 <td>+VACT_GPS_IN</td>
+<td>J4 GPS active input; connected near R4</td>
 </tr>
 <tr>
 <td>ALT_DFU_BOOT</td>
+<td>J4 DFU/control signal</td>
 </tr>
 <tr>
 <td>ALT_DFU_NRESET</td>
+<td>J4 DFU/control signal</td>
 </tr>
 <tr>
 <td>ALT_DFU_IDLE</td>
+<td>J4 DFU/control signal</td>
 </tr>
 <tr>
 <td>AUX_NCHARGING</td>
+<td>J4 charge/status signal</td>
 </tr>
 <tr>
 <td>SCL</td>
+<td>J4 I2C clock signal</td>
 </tr>
 <tr>
 <td>SDA</td>
+<td>J4 I2C data signal</td>
 </tr>
 <tr>
 <td>AUX1</td>
+<td>J4 AUX signal</td>
 </tr>
 <tr>
 <td>AUX2</td>
+<td>J4 AUX signal</td>
 </tr>
 <tr>
 <td>AUX3</td>
+<td>J4 AUX signal</td>
 </tr>
 <tr>
 <td>AUX4</td>
+<td>J4 AUX signal</td>
 </tr>
 <tr>
 <td>ATTN</td>
+<td>J4 attention signal</td>
 </tr>
 <tr>
 <td>AUX_EN</td>
+<td>J4 AUX enable signal</td>
 </tr>
 <tr>
 <td>AUX_RX</td>
+<td>J4 AUX receive signal</td>
 </tr>
 <tr>
 <td>AUX_TX</td>
+<td>J4 AUX transmit signal</td>
 </tr>
 <tr>
 <td>NC_RX</td>
+<td>J4 RX_P net label shown as NC_RX</td>
 </tr>
 <tr>
 <td>NC_TX</td>
+<td>J4 TX_P net label shown as NC_TX</td>
 </tr>
 <tr>
 <td>+VMODEM</td>
+<td>Connected to J4 VMODEM_P pins</td>
 </tr>
 <tr>
 <td>USB_D_P</td>
+<td>J4 USB data positive</td>
 </tr>
 <tr>
 <td>USB_D_N</td>
+<td>J4 USB data negative</td>
 </tr>
 <tr>
 <td>+VUSB</td>
+<td>J4 USB power</td>
 </tr>
 <tr>
 <td>ALT_DFU_RX</td>
+<td>J4 alternate DFU receive</td>
 </tr>
 <tr>
 <td>ALT_DFU_TX</td>
+<td>J4 alternate DFU transmit</td>
 </tr>
 <tr>
 <td>RTX</td>
+<td>J4 UART signal</td>
 </tr>
 <tr>
 <td>CTX</td>
+<td>J4 UART signal</td>
 </tr>
 <tr>
 <td>BOOT</td>
+<td>J4 boot signal</td>
 </tr>
 <tr>
 <td>NRST</td>
+<td>J4 reset signal</td>
 </tr>
 </tbody>
 </table>
+<hr />
 <h2>SIM Card</h2>
-<h3>SIM Card Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -2265,194 +2235,153 @@
 </thead>
 <tbody>
 <tr>
-<td>SIM</td>
+<td>SIM Card</td>
 <td style="text-align: right;">1</td>
 <td>VCC</td>
 <td>SIM_VCC</td>
 </tr>
 <tr>
-<td>SIM</td>
+<td>SIM Card</td>
 <td style="text-align: right;">2</td>
 <td>RST</td>
-<td>SIM_RST</td>
+<td>SIM_RST via R5 22R</td>
 </tr>
 <tr>
-<td>SIM</td>
+<td>SIM Card</td>
 <td style="text-align: right;">3</td>
 <td>CLK</td>
-<td>SIM_CLK</td>
+<td>SIM_CLK via R6 22R</td>
 </tr>
 <tr>
-<td>Power</td>
+<td>SIM Card</td>
 <td style="text-align: right;">5</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>SIM</td>
+<td>SIM Card</td>
 <td style="text-align: right;">6</td>
 <td>VPP</td>
-<td>No connect</td>
+<td>No net label visible</td>
 </tr>
 <tr>
-<td>SIM</td>
+<td>SIM Card</td>
 <td style="text-align: right;">7</td>
 <td>IO</td>
-<td>SIM_IO</td>
+<td>SIM_IO via R8 22R</td>
 </tr>
 <tr>
-<td>Card detect</td>
+<td>Card Detect</td>
 <td style="text-align: right;">13</td>
 <td>DSW</td>
 <td>SIM_NPRESENT</td>
 </tr>
 <tr>
-<td>Card detect</td>
+<td>Card Detect</td>
 <td style="text-align: right;">10</td>
 <td>CSW</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">19</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">18</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">17</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">16</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">15</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">14</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">12</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">11</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">9</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Ground</td>
+<td>Shield / Ground</td>
 <td style="text-align: right;">8</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h3>TVS1 Pin Mapping</h3>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th style="text-align: right;">Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">1</td>
-<td></td>
-<td>SIM_VCC</td>
-</tr>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">3</td>
-<td></td>
-<td>SIM_RST</td>
-</tr>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">4</td>
-<td></td>
-<td>SIM_CLK</td>
-</tr>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">5</td>
-<td></td>
-<td>SIM_IO</td>
-</tr>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">6</td>
-<td></td>
-<td>SIM_NPRESENT</td>
-</tr>
-<tr>
-<td>ESD protection</td>
-<td style="text-align: right;">2</td>
-<td></td>
-<td>GND</td>
-</tr>
-</tbody>
-</table>
-<h3>SIM Card Named Nets and Signals</h3>
+<h3>SIM Card Named Nets / Signals</h3>
 <table>
 <thead>
 <tr>
 <th>Net/Signal</th>
+<th>Notes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SIM_VCC</td>
+<td>SIM card VCC line; connected to J5 pin 1 and C2 100n</td>
 </tr>
 <tr>
 <td>SIM_RST</td>
+<td>SIM card reset line; series R5 22R to J5 pin 2</td>
 </tr>
 <tr>
 <td>SIM_CLK</td>
+<td>SIM card clock line; series R6 22R to J5 pin 3</td>
 </tr>
 <tr>
 <td>SIM_IO</td>
+<td>SIM card IO line; series R8 22R to J5 pin 7; R7 15k shown</td>
 </tr>
 <tr>
 <td>SIM_NPRESENT</td>
+<td>SIM card presence signal to J5 card-detect contact</td>
 </tr>
 <tr>
 <td>GND</td>
+<td>SIM card ground and shield ground</td>
 </tr>
 </tbody>
 </table>
+<hr />
 <h2>Notecard Support</h2>
-<h3>Notecard Support Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -2483,28 +2412,72 @@
 </thead>
 <tbody>
 <tr>
-<td>Mechanical support</td>
+<td>Mechanical / Ground</td>
 <td style="text-align: right;">1</td>
-<td></td>
+<td>No name visible</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h3>Notecard Support Named Nets and Signals</h3>
+<hr />
+<h2>Title Block and Sheet Notes</h2>
 <table>
 <thead>
 <tr>
-<th>Net/Signal</th>
+<th>Field</th>
+<th>Text</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>GND</td>
+<td>Copyright</td>
+<td>Copyright © 2023 Blues Inc.</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>04_NOTECARD-CONNECTION.SchDoc</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>100426_notecarrier-xs.PrjPCB</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>Byte Lab Grupa d.o.o.</td>
+</tr>
+<tr>
+<td>Company address</td>
+<td>Medarska 69/1, 10000 Zagreb, Croatia</td>
+</tr>
+<tr>
+<td>Company website</td>
+<td>www.byte-lab.com</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>M. Marsic</td>
+</tr>
+<tr>
+<td>Acceptor</td>
+<td>J. Wiedey</td>
+</tr>
+<tr>
+<td>Sheet</td>
+<td>4 of 5</td>
+</tr>
+<tr>
+<td>Rev</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>A4</td>
 </tr>
 </tbody>
 </table>
 <h2>Page 5</h2>
 <h2>Sheet Notes and Title Block</h2>
+<h3>Title Block Notes</h3>
 <table>
 <thead>
 <tr>
@@ -2530,11 +2503,11 @@
 <td>Byte Lab Grupa d.o.o.</td>
 </tr>
 <tr>
-<td>Company Address</td>
+<td>Company address</td>
 <td>Medarska 69/1, 10000 Zagreb, Croatia</td>
 </tr>
 <tr>
-<td>Company Website</td>
+<td>Company website</td>
 <td>www.byte-lab.com</td>
 </tr>
 <tr>
@@ -2550,7 +2523,7 @@
 <td>5 of 5</td>
 </tr>
 <tr>
-<td>Revision</td>
+<td>Rev</td>
 <td>11</td>
 </tr>
 <tr>
@@ -2559,12 +2532,75 @@
 </tr>
 </tbody>
 </table>
-<h2>Battery Charger w/ Power Path</h2>
-<h3>Battery Charger w/ Power Path Design Notes</h3>
+<h3>Named Nets and Signals Observed</h3>
 <table>
 <thead>
 <tr>
-<th>Note Type</th>
+<th>Net/Signal</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+VBUS</td>
+<td>VBUS rail, generated by VBUS ORing block and used by battery charger input</td>
+</tr>
+<tr>
+<td>+VMAIN</td>
+<td>Main rail from charger/power path, input to 3V3 buck/boost regulator</td>
+</tr>
+<tr>
+<td>+VMODEM</td>
+<td>Rail connected from +VMAIN through R10 0R0</td>
+</tr>
+<tr>
+<td>+VBAT</td>
+<td>Battery rail at U2 BAT / TS area</td>
+</tr>
+<tr>
+<td>+VIO</td>
+<td>3.3 V output rail from U1 VOUT</td>
+</tr>
+<tr>
+<td>+VUSB</td>
+<td>USB power input to U3 VIN2</td>
+</tr>
+<tr>
+<td>+VESLOV</td>
+<td>Input rail to U3 VIN1</td>
+</tr>
+<tr>
+<td>AUX_NCHARGING</td>
+<td>Connected to U2 STAT and LED circuit</td>
+</tr>
+<tr>
+<td>VIO_EN</td>
+<td>Enable net for U1 EN</td>
+</tr>
+<tr>
+<td>SDA</td>
+<td>I2C SDA net to U2</td>
+</tr>
+<tr>
+<td>SCL</td>
+<td>I2C SCL net to U2</td>
+</tr>
+<tr>
+<td>SW</td>
+<td>Switching node at U2 SW and L2</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>Ground</td>
+</tr>
+</tbody>
+</table>
+<h2>Battery Charger w/ Power Path</h2>
+<h3>Design Notes</h3>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
 <th>Note</th>
 </tr>
 </thead>
@@ -2619,7 +2655,7 @@
 </tr>
 </tbody>
 </table>
-<h3>Battery Charger w/ Power Path Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -2631,10 +2667,6 @@
 <tr>
 <td>U2</td>
 <td>BQ25628ERYKR</td>
-</tr>
-<tr>
-<td>L2</td>
-<td>XFL4020-152MEC</td>
 </tr>
 <tr>
 <td>LD1</td>
@@ -2659,6 +2691,10 @@
 <tr>
 <td>R14</td>
 <td>15k</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>XFL4020-152MEC</td>
 </tr>
 <tr>
 <td>C9</td>
@@ -2694,7 +2730,7 @@
 </tr>
 </tbody>
 </table>
-<h3>U2 Pin Mapping — BQ25628ERYKR</h3>
+<h3>U2 Pin Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -2706,7 +2742,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Power Input</td>
+<td>Input Power</td>
 <td style="text-align: right;">18</td>
 <td>VBUS</td>
 <td>+VBUS</td>
@@ -2724,85 +2760,85 @@
 <td>SCL</td>
 </tr>
 <tr>
-<td>Control/Status</td>
+<td>Interrupt</td>
 <td style="text-align: right;">11</td>
 <td>INT</td>
-<td>No connect</td>
+<td>No connect shown</td>
 </tr>
 <tr>
-<td>Control/Status</td>
+<td>Control</td>
 <td style="text-align: right;">14</td>
 <td>CE</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Control/Status</td>
+<td>Status</td>
 <td style="text-align: right;">3</td>
 <td>PG</td>
-<td>No connect</td>
+<td>No connect shown</td>
 </tr>
 <tr>
-<td>Control/Status</td>
+<td>Status</td>
 <td style="text-align: right;">10</td>
 <td>STAT</td>
 <td>AUX_NCHARGING</td>
 </tr>
 <tr>
-<td>Control/Status</td>
+<td>Control</td>
 <td style="text-align: right;">7</td>
 <td>QON</td>
-<td>No connect</td>
+<td>No connect shown</td>
 </tr>
 <tr>
 <td>Power Path</td>
 <td style="text-align: right;">17</td>
 <td>PMID</td>
-<td>PMID node to C14, C15</td>
+<td>PMID node with C14 and C15 to GND</td>
 </tr>
 <tr>
-<td>Regulator Bias</td>
+<td>Regulator</td>
 <td style="text-align: right;">2</td>
 <td>REGN</td>
-<td>REGN node to C16</td>
+<td>REGN node with C16 to GND</td>
 </tr>
 <tr>
-<td>Switching Regulator</td>
+<td>Buck Regulator</td>
 <td style="text-align: right;">16</td>
 <td>SW</td>
 <td>SW</td>
 </tr>
 <tr>
-<td>Switching Regulator</td>
+<td>Buck Regulator</td>
 <td style="text-align: right;">1</td>
 <td>BTST</td>
-<td>BTST node to C9</td>
+<td>BTST node with C9 to SW</td>
 </tr>
 <tr>
-<td>Power Output</td>
+<td>System Output</td>
 <td style="text-align: right;">9</td>
 <td>SYS</td>
 <td>+VMAIN</td>
 </tr>
 <tr>
-<td>Configuration</td>
+<td>Charge Configuration</td>
 <td style="text-align: right;">4</td>
 <td>ILIM</td>
-<td>ILIM node to R12</td>
+<td>ILIM node with R12 to GND</td>
 </tr>
 <tr>
-<td>Battery / TS</td>
+<td>Battery Thermistor / Bias</td>
 <td style="text-align: right;">5</td>
 <td>TS_BIAS</td>
-<td>TS_BIAS node to R13</td>
+<td>TS_BIAS node with R13</td>
 </tr>
 <tr>
-<td>Battery / TS</td>
+<td>Battery Thermistor / Battery</td>
 <td style="text-align: right;">6</td>
 <td>TS</td>
-<td>TS divider node at R13/R14 junction</td>
+<td>+VBAT / TS node</td>
 </tr>
 <tr>
-<td>Battery / TS</td>
+<td>Battery</td>
 <td style="text-align: right;">8</td>
 <td>BAT</td>
 <td>+VBAT</td>
@@ -2815,102 +2851,35 @@
 </tr>
 </tbody>
 </table>
-<h3>Battery Charger w/ Power Path Named Nets and Signals</h3>
-<table>
-<thead>
-<tr>
-<th>Net/Signal</th>
-<th>Context</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>+VBUS</td>
-<td>U2 VBUS input rail; connected to R11, C10, C11</td>
-</tr>
-<tr>
-<td>+VMAIN</td>
-<td>U2 SYS / buck regulator output rail; connected to L2 output, C12, R10</td>
-</tr>
-<tr>
-<td>+VMODEM</td>
-<td>Connected from +VMAIN through R10 0R0</td>
-</tr>
-<tr>
-<td>+VBAT</td>
-<td>U2 BAT battery rail; connected to C13</td>
-</tr>
-<tr>
-<td>AUX_NCHARGING</td>
-<td>U2 STAT signal; connected to LD1</td>
-</tr>
-<tr>
-<td>SDA</td>
-<td>I2C data signal to U2</td>
-</tr>
-<tr>
-<td>SCL</td>
-<td>I2C clock signal to U2</td>
-</tr>
-<tr>
-<td>SW</td>
-<td>U2 switching node; connected to L2 and C9</td>
-</tr>
-<tr>
-<td>GND</td>
-<td>Ground reference</td>
-</tr>
-<tr>
-<td>PMID</td>
-<td>U2 PMID local node; connected to C14 and C15</td>
-</tr>
-<tr>
-<td>REGN</td>
-<td>U2 REGN local node; connected to C16</td>
-</tr>
-<tr>
-<td>TS_BIAS</td>
-<td>U2 TS_BIAS local node; connected to R13</td>
-</tr>
-<tr>
-<td>TS</td>
-<td>U2 TS local divider node at R13/R14 junction</td>
-</tr>
-<tr>
-<td>ILIM</td>
-<td>U2 ILIM local node; connected to R12</td>
-</tr>
-</tbody>
-</table>
 <h2>3V3 Buck/Boost Regulator</h2>
-<h3>3V3 Buck/Boost Regulator Design Notes</h3>
+<h3>Design Notes</h3>
 <table>
 <thead>
 <tr>
-<th>Note Type</th>
+<th>Topic</th>
 <th>Note</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Regulator</td>
+<td>3V3 Buck/Boost Regulator</td>
 <td>Input Voltage: 1.8V - 5.5V</td>
 </tr>
 <tr>
-<td>Regulator</td>
+<td>3V3 Buck/Boost Regulator</td>
 <td>Output Voltage: 3.3V</td>
 </tr>
 <tr>
-<td>Regulator</td>
+<td>3V3 Buck/Boost Regulator</td>
 <td>Peak Output Current: 500mA</td>
 </tr>
 <tr>
-<td>Regulator</td>
+<td>3V3 Buck/Boost Regulator</td>
 <td>Average Current: 100mA</td>
 </tr>
 </tbody>
 </table>
-<h3>3V3 Buck/Boost Regulator Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -2945,7 +2914,7 @@
 </tr>
 </tbody>
 </table>
-<h3>U1 Pin Mapping — ISL9122AIINZ-T</h3>
+<h3>U1 Pin Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -2957,28 +2926,34 @@
 </thead>
 <tbody>
 <tr>
-<td>Switching</td>
+<td>Switching Inductor</td>
 <td>B1</td>
 <td>LX1</td>
-<td>LX1 side of L1</td>
+<td>L1 / LX1 switching node</td>
 </tr>
 <tr>
-<td>Switching</td>
+<td>Switching Inductor</td>
 <td>A2</td>
 <td>LX2</td>
-<td>LX2 side of L1</td>
+<td>L1 / LX2 switching node</td>
 </tr>
 <tr>
-<td>Power Input</td>
+<td>Input Power</td>
 <td>C1</td>
 <td>VIN</td>
 <td>+VMAIN</td>
 </tr>
 <tr>
+<td>Output Power</td>
+<td>B2</td>
+<td>VOUT</td>
+<td>+VIO</td>
+</tr>
+<tr>
 <td>Enable</td>
 <td>C2</td>
 <td>EN</td>
-<td>VIO_EN</td>
+<td>VIO_EN; R9 to +VMAIN; C7 to GND</td>
 </tr>
 <tr>
 <td>Ground</td>
@@ -2987,70 +2962,21 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>Power Output</td>
-<td>B2</td>
-<td>VOUT</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>I2C / Control</td>
+<td>Interface</td>
 <td>D2</td>
 <td>SDA</td>
-<td>GND</td>
+<td>No connect shown</td>
 </tr>
 <tr>
-<td>I2C / Control</td>
+<td>Interface</td>
 <td>D1</td>
 <td>SCL</td>
-<td>GND</td>
-</tr>
-</tbody>
-</table>
-<h3>3V3 Buck/Boost Regulator Named Nets and Signals</h3>
-<table>
-<thead>
-<tr>
-<th>Net/Signal</th>
-<th>Context</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>+VMAIN</td>
-<td>Input rail to U1 VIN; connected to C6 and R9</td>
-</tr>
-<tr>
-<td>+VIO</td>
-<td>Output rail from U1 VOUT; connected to C8</td>
-</tr>
-<tr>
-<td>VIO_EN</td>
-<td>Enable signal to U1 EN</td>
-</tr>
-<tr>
-<td>GND</td>
-<td>Ground reference</td>
-</tr>
-<tr>
-<td>SDA</td>
-<td>U1 SDA pin label, tied to GND as drawn</td>
-</tr>
-<tr>
-<td>SCL</td>
-<td>U1 SCL pin label, tied to GND as drawn</td>
-</tr>
-<tr>
-<td>LX1</td>
-<td>U1 switching node to L1</td>
-</tr>
-<tr>
-<td>LX2</td>
-<td>U1 switching node to L1</td>
+<td>GND shown</td>
 </tr>
 </tbody>
 </table>
 <h2>VBUS ORing</h2>
-<h3>VBUS ORing Components</h3>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -3065,7 +2991,7 @@
 </tr>
 </tbody>
 </table>
-<h3>U3 Pin Mapping — LM66200DRLR</h3>
+<h3>U3 Pin Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -3077,13 +3003,13 @@
 </thead>
 <tbody>
 <tr>
-<td>Power Input</td>
+<td>Input Power</td>
 <td style="text-align: right;">3</td>
 <td>VIN1</td>
 <td>+VESLOV</td>
 </tr>
 <tr>
-<td>Power Input</td>
+<td>Input Power</td>
 <td style="text-align: right;">6</td>
 <td>VIN2</td>
 <td>+VUSB</td>
@@ -3107,13 +3033,13 @@
 <td>GND</td>
 </tr>
 <tr>
-<td>Power Output</td>
+<td>Output Power</td>
 <td style="text-align: right;">2</td>
 <td>VOUT</td>
 <td>+VBUS</td>
 </tr>
 <tr>
-<td>Power Output</td>
+<td>Output Power</td>
 <td style="text-align: right;">7</td>
 <td>VOUT</td>
 <td>+VBUS</td>
@@ -3122,39 +3048,579 @@
 <td>Status</td>
 <td style="text-align: right;">8</td>
 <td>STAT</td>
-<td>No connect</td>
-</tr>
-</tbody>
-</table>
-<h3>VBUS ORing Named Nets and Signals</h3>
-<table>
-<thead>
-<tr>
-<th>Net/Signal</th>
-<th>Context</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>+VESLOV</td>
-<td>U3 VIN1 input rail</td>
-</tr>
-<tr>
-<td>+VUSB</td>
-<td>U3 VIN2 input rail</td>
-</tr>
-<tr>
-<td>+VBUS</td>
-<td>U3 VOUT output rail</td>
-</tr>
-<tr>
-<td>GND</td>
-<td>Ground reference</td>
+<td>No connect shown</td>
 </tr>
 </tbody>
 </table>
 <h2>Page 6</h2>
-<h2>Sheet Notes and Title Block</h2>
+<h2>Starnote Connector</h2>
+<h3>Components</h3>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Value/Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J6</td>
+<td>MDT420E01001</td>
+</tr>
+<tr>
+<td>SW1</td>
+<td>EVP-BB2A9B000</td>
+</tr>
+</tbody>
+</table>
+<h3>J6 Pin Mapping</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th style="text-align: right;">Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bottom Power</td>
+<td style="text-align: right;">2</td>
+<td>VIO_P</td>
+<td>+VIO</td>
+</tr>
+<tr>
+<td>Bottom Power</td>
+<td style="text-align: right;">4</td>
+<td>VIO_P</td>
+<td>+VIO</td>
+</tr>
+<tr>
+<td>Bottom Ground</td>
+<td style="text-align: right;">6</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">8</td>
+<td>NC8</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">10</td>
+<td>NC10</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">12</td>
+<td>NC12</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">14</td>
+<td>NC14</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">16</td>
+<td>NC16</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom Ground</td>
+<td style="text-align: right;">18</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">20</td>
+<td>NC20</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">22</td>
+<td>NC22</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">32</td>
+<td>NC32</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">34</td>
+<td>NC34</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">36</td>
+<td>NC36</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">38</td>
+<td>NC38</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">40</td>
+<td>NC40</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">42</td>
+<td>NC42</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">44</td>
+<td>NC44</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">46</td>
+<td>NC46</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">48</td>
+<td>NC48</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">50</td>
+<td>NC50</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">52</td>
+<td>NC52</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">54</td>
+<td>NC54</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom AUX</td>
+<td style="text-align: right;">56</td>
+<td>AUX_EN_P</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom AUX</td>
+<td style="text-align: right;">58</td>
+<td>AUX_RX_P</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom AUX</td>
+<td style="text-align: right;">60</td>
+<td>AUX_TX_P</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom UART</td>
+<td style="text-align: right;">62</td>
+<td>RX_P</td>
+<td>NC_TX / TX port</td>
+</tr>
+<tr>
+<td>Bottom UART</td>
+<td style="text-align: right;">64</td>
+<td>TX_P</td>
+<td>NC_RX / RX port</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">66</td>
+<td>NC66</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom No Connect</td>
+<td style="text-align: right;">68</td>
+<td>NC68</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Bottom Modem Power</td>
+<td style="text-align: right;">70</td>
+<td>VMODEM_P</td>
+<td>+VMODEM</td>
+</tr>
+<tr>
+<td>Bottom Modem Power</td>
+<td style="text-align: right;">72</td>
+<td>VMODEM_P</td>
+<td>+VMODEM</td>
+</tr>
+<tr>
+<td>Bottom Modem Power</td>
+<td style="text-align: right;">74</td>
+<td>VMODEM_P</td>
+<td>+VMODEM</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">1</td>
+<td>NC1</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">3</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">5</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top USB</td>
+<td style="text-align: right;">7</td>
+<td>USB_DP</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top USB</td>
+<td style="text-align: right;">9</td>
+<td>USB_DN</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">11</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top USB Power</td>
+<td style="text-align: right;">13</td>
+<td>VUSB</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">15</td>
+<td>NC15</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">17</td>
+<td>NC17</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">19</td>
+<td>NC19</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">21</td>
+<td>NC21</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">23</td>
+<td>NC23</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">33</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">35</td>
+<td>NC35</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">37</td>
+<td>NC37</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">39</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">41</td>
+<td>NC41</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">43</td>
+<td>NC43</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">45</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">47</td>
+<td>NC47</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">49</td>
+<td>NC49</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">51</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">53</td>
+<td>NC53</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">55</td>
+<td>NC55</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">57</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">59</td>
+<td>NC59</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">61</td>
+<td>NC61</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">63</td>
+<td>NC63</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Boot</td>
+<td style="text-align: right;">65</td>
+<td>BOOT</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Reset</td>
+<td style="text-align: right;">67</td>
+<td>RST</td>
+<td>RST to SW1; SW1 to GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">69</td>
+<td>NC69</td>
+<td>No connect</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">71</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top Ground</td>
+<td style="text-align: right;">73</td>
+<td>GND</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>Top No Connect</td>
+<td style="text-align: right;">75</td>
+<td>NC75</td>
+<td>No connect</td>
+</tr>
+</tbody>
+</table>
+<h3>SW1 Pin / Signal Notes</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reset</td>
+<td>Not shown</td>
+<td>SW1</td>
+<td>Connects J6 pin 67 RST to GND when actuated</td>
+</tr>
+</tbody>
+</table>
+<h3>Named Nets and Signals</h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+VIO</td>
+<td>Connected to J6 pins 2 and 4, both named VIO_P</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>Connected to multiple J6 GND pins and SW1</td>
+</tr>
+<tr>
+<td>NC_TX</td>
+<td>Net label on TX port wiring to J6 pin 62 RX_P</td>
+</tr>
+<tr>
+<td>NC_RX</td>
+<td>Net label on RX port wiring to J6 pin 64 TX_P</td>
+</tr>
+<tr>
+<td>TX</td>
+<td>Port label associated with NC_TX</td>
+</tr>
+<tr>
+<td>RX</td>
+<td>Port label associated with NC_RX</td>
+</tr>
+<tr>
+<td>+VMODEM</td>
+<td>Connected to J6 pins 70, 72, and 74, all named VMODEM_P</td>
+</tr>
+<tr>
+<td>RST</td>
+<td>J6 pin 67 reset signal; switched to GND by SW1</td>
+</tr>
+<tr>
+<td>BOOT</td>
+<td>J6 pin 65; shown no connect</td>
+</tr>
+<tr>
+<td>USB_DP</td>
+<td>J6 pin 7; shown no connect</td>
+</tr>
+<tr>
+<td>USB_DN</td>
+<td>J6 pin 9; shown no connect</td>
+</tr>
+<tr>
+<td>VUSB</td>
+<td>J6 pin 13; shown no connect</td>
+</tr>
+</tbody>
+</table>
+<h2>Starnote Support</h2>
+<h3>Components</h3>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Value/Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ASS2</td>
+<td>KNOB M2.5x4-INOX</td>
+</tr>
+<tr>
+<td>OBJ2</td>
+<td>9774025151R</td>
+</tr>
+</tbody>
+</table>
+<h3>OBJ2 Pin Mapping</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th style="text-align: right;">Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Support Ground</td>
+<td style="text-align: right;">1</td>
+<td>Not shown</td>
+<td>GND</td>
+</tr>
+</tbody>
+</table>
+<h3>Named Nets and Signals</h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GND</td>
+<td>Connected to OBJ2 pin 1</td>
+</tr>
+</tbody>
+</table>
+<h2>Title Block and Notes</h2>
 <table>
 <thead>
 <tr>
@@ -3180,11 +3646,11 @@
 <td>Byte Lab Grupa d.o.o.</td>
 </tr>
 <tr>
-<td>Company address</td>
+<td>Address</td>
 <td>Medarska 69/1, 10000 Zagreb, Croatia</td>
 </tr>
 <tr>
-<td>Company website</td>
+<td>Website</td>
 <td>www.byte-lab.com</td>
 </tr>
 <tr>
@@ -3209,8 +3675,15 @@
 </tr>
 </tbody>
 </table>
-<h2>Starnote Connector</h2>
-<h3>Starnote Connector Components</h3>
+<h2>Page 7</h2>
+<h2>Page Type / Visible Board Identification</h2>
+<ul>
+<li>The provided image appears to be a PCB render or board layout view, not a traditional schematic sheet.</li>
+<li>Visible board markings: <code>blues</code>, <code>NOTECARRIER-XS</code>, <code>V1.2</code>.</li>
+<li>Visible functional area markings: <code>STARNOTE</code>, <code>NOTECARD</code>, <code>QWIIC</code>, <code>LIPO</code>, <code>ESLOV</code>.</li>
+<li>No schematic title block, sheet number, or revision block is visible beyond the silkscreen text above.</li>
+</ul>
+<h2>Visible Components</h2>
 <table>
 <thead>
 <tr>
@@ -3220,16 +3693,58 @@
 </thead>
 <tbody>
 <tr>
-<td>J6</td>
-<td>MDT420E01001</td>
+<td>No reference visible</td>
+<td>Blues Notecarrier-XS PCB, marked <code>V1.2</code></td>
 </tr>
 <tr>
-<td>SW1</td>
-<td>EVB-B2A9B000</td>
+<td>No reference visible</td>
+<td>STARNOTE socket / connector area</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>NOTECARD socket / connector area</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>Top expansion header with labeled signals</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>Bottom expansion header with labeled signals</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>4-pin unlabeled header near top edge</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>QWIIC connector</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>USB-C connector</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>LIPO 2-pin battery connector, marked <code>+</code> and <code>-</code></td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>ESLOV connector</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>Tactile pushbutton near top edge</td>
+</tr>
+<tr>
+<td>No reference visible</td>
+<td>Small 2-pad component or jumper near <code>VGPS_IN</code> / <code>VGPS_OUT</code>; reference and value not readable</td>
 </tr>
 </tbody>
 </table>
-<h3>J6 Pin Mapping</h3>
+<h2>Top Expansion Header</h2>
+<p>Pin positions are transcribed by visible left-to-right order because explicit pin numbers are not visible.</p>
+<h3>Top Expansion Header — Pin Mapping</h3>
 <table>
 <thead>
 <tr>
@@ -3241,803 +3756,268 @@
 </thead>
 <tbody>
 <tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">2</td>
-<td>VIO_P</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">4</td>
-<td>VIO_P</td>
-<td>+VIO</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">6</td>
+<td>Ground</td>
+<td style="text-align: right;">1 from left</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">8</td>
-<td>SIM_VCC</td>
-<td>No connect mark</td>
+<td>I2C</td>
+<td style="text-align: right;">2 from left</td>
+<td>SDA</td>
+<td>SDA</td>
 </tr>
 <tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">10</td>
-<td>SIM_RST</td>
-<td>No connect mark</td>
+<td>I2C</td>
+<td style="text-align: right;">3 from left</td>
+<td>SCL</td>
+<td>SCL</td>
 </tr>
 <tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">12</td>
-<td>SIM_IO</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">14</td>
-<td>SIM_CLK</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">16</td>
-<td>SIM_PRESENT</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">18</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">20</td>
-<td>VACT_GPS_OUT</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">22</td>
-<td>VACT_GPS_IN</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">32</td>
-<td>ALT_DFU_BOOT</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">34</td>
-<td>ALT_DFU_RESET</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">36</td>
-<td>ALT_DFU_ACTIVE</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">38</td>
-<td>AUX_CHARGING</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">40</td>
-<td>SCL_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">42</td>
-<td>SDA_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">44</td>
-<td>NC44</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">46</td>
-<td>AUX1</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">48</td>
-<td>AUX2</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">50</td>
-<td>AUX3</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">52</td>
-<td>AUX4</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">54</td>
-<td>ATTN_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">56</td>
-<td>AUX_EN_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">58</td>
-<td>AUX_RX_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">60</td>
-<td>AUX_TX_P</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">62</td>
-<td>RX_P</td>
-<td>NC_TX; TX port label</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">64</td>
-<td>TX_P</td>
-<td>NC_RX; RX port label</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">66</td>
-<td>NC66</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">68</td>
-<td>NC68</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">70</td>
-<td>VMODEM_P</td>
-<td>+VMODEM</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">72</td>
-<td>VMODEM_P</td>
-<td>+VMODEM</td>
-</tr>
-<tr>
-<td>BOTTOM</td>
-<td style="text-align: right;">74</td>
-<td>VMODEM_P</td>
-<td>+VMODEM</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">1</td>
-<td>NC1</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">3</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">5</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">7</td>
-<td>USB_DP</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">9</td>
-<td>USB_DN</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">11</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">13</td>
-<td>VUSB</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">15</td>
-<td>NC15</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">17</td>
-<td>NC17</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">19</td>
-<td>NC19</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">21</td>
-<td>NC21</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">23</td>
-<td>NC23</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">33</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">35</td>
-<td>NC35</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">37</td>
-<td>NC37</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">39</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">41</td>
-<td>ALT_DFU_RX</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">43</td>
-<td>ALT_DFU_TX</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">45</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">47</td>
-<td>RTX</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">49</td>
-<td>CTX</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">51</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">53</td>
-<td>NC53</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">55</td>
-<td>NC55</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">57</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">59</td>
-<td>NC59</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">61</td>
-<td>NC61</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">63</td>
-<td>NC63</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">65</td>
-<td>BOOT</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">67</td>
-<td>RST</td>
-<td>RST to SW1; SW1 connects to GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">69</td>
-<td>NC69</td>
-<td>No connect mark</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">71</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">73</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>TOP</td>
-<td style="text-align: right;">75</td>
-<td>NC75</td>
-<td>No connect mark</td>
-</tr>
-</tbody>
-</table>
-<h3>Starnote Connector Named Nets and Signals</h3>
-<table>
-<thead>
-<tr>
-<th>Net/Signal</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>+VIO</td>
-<td>Connected to J6 pins 2 and 4, VIO_P.</td>
-</tr>
-<tr>
-<td>GND</td>
-<td>Connected to multiple J6 GND pins and SW1.</td>
-</tr>
-<tr>
-<td>NC_TX</td>
-<td>Connected to J6 pin 62 RX_P; associated with TX port label.</td>
-</tr>
-<tr>
-<td>NC_RX</td>
-<td>Connected to J6 pin 64 TX_P; associated with RX port label.</td>
-</tr>
-<tr>
-<td>TX</td>
-<td>Port label associated with NC_TX into J6 pin 62 RX_P.</td>
-</tr>
-<tr>
+<td>Serial</td>
+<td style="text-align: right;">4 from left</td>
 <td>RX</td>
-<td>Port label associated with NC_RX into J6 pin 64 TX_P.</td>
+<td>RX</td>
 </tr>
 <tr>
-<td>+VMODEM</td>
-<td>Connected to J6 pins 70, 72, and 74, VMODEM_P.</td>
+<td>Serial</td>
+<td style="text-align: right;">5 from left</td>
+<td>TX</td>
+<td>TX</td>
 </tr>
 <tr>
-<td>RST</td>
-<td>Connected to J6 pin 67 and SW1; SW1 connects RST to GND.</td>
+<td>Serial</td>
+<td style="text-align: right;">6 from left</td>
+<td>RTX</td>
+<td>RTX</td>
+</tr>
+<tr>
+<td>Serial</td>
+<td style="text-align: right;">7 from left</td>
+<td>CTX</td>
+<td>CTX</td>
+</tr>
+<tr>
+<td>Control</td>
+<td style="text-align: right;">8 from left</td>
+<td>ATTN</td>
+<td>ATTN</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">9 from left</td>
+<td>AUX1</td>
+<td>AUX1</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">10 from left</td>
+<td>AUX2</td>
+<td>AUX2</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">11 from left</td>
+<td>AUX3</td>
+<td>AUX3</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">12 from left</td>
+<td>AUX4</td>
+<td>AUX4</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">13 from left</td>
+<td>AUX_EN</td>
+<td>AUX_EN</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">14 from left</td>
+<td>AUX_RX</td>
+<td>AUX_RX</td>
+</tr>
+<tr>
+<td>Auxiliary</td>
+<td style="text-align: right;">15 from left</td>
+<td>AUX_TX</td>
+<td>AUX_TX</td>
+</tr>
+<tr>
+<td>Ground</td>
+<td style="text-align: right;">16 from left</td>
+<td>GND</td>
+<td>GND</td>
 </tr>
 </tbody>
 </table>
-<h2>Starnote Support</h2>
-<h3>Starnote Support Components</h3>
+<h2>Bottom Expansion Header</h2>
+<p>Pin positions are transcribed by visible left-to-right order because explicit pin numbers are not visible.</p>
+<h3>Bottom Expansion Header — Pin Mapping</h3>
 <table>
 <thead>
 <tr>
-<th>Reference</th>
-<th>Value/Part</th>
+<th>Group</th>
+<th style="text-align: right;">Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ASS2</td>
-<td>KNOB M2.5x4-INOX</td>
+<td>Ground</td>
+<td style="text-align: right;">1 from left</td>
+<td>GND</td>
+<td>GND</td>
 </tr>
 <tr>
-<td>OBJ2</td>
-<td>9774025151R</td>
+<td>Serial</td>
+<td style="text-align: right;">2 from left</td>
+<td>RX</td>
+<td>RX</td>
+</tr>
+<tr>
+<td>Serial</td>
+<td style="text-align: right;">3 from left</td>
+<td>TX</td>
+<td>TX</td>
+</tr>
+<tr>
+<td>Boot / Reset</td>
+<td style="text-align: right;">4 from left</td>
+<td>BOOT</td>
+<td>BOOT</td>
+</tr>
+<tr>
+<td>Boot / Reset</td>
+<td style="text-align: right;">5 from left</td>
+<td>NRST</td>
+<td>NRST</td>
+</tr>
+<tr>
+<td>State / Mode</td>
+<td style="text-align: right;">6 from left</td>
+<td>IDLE</td>
+<td>IDLE; nearby marking also shows <code>ALT</code> / <code>DFU</code></td>
+</tr>
+<tr>
+<td>GPS Power</td>
+<td style="text-align: right;">7 from left</td>
+<td>VGPS_IN</td>
+<td>VGPS_IN</td>
+</tr>
+<tr>
+<td>GPS Power</td>
+<td style="text-align: right;">8 from left</td>
+<td>VGPS_OUT</td>
+<td>VGPS_OUT</td>
+</tr>
+<tr>
+<td>Enable</td>
+<td style="text-align: right;">9 from left</td>
+<td>EN</td>
+<td>EN</td>
+</tr>
+<tr>
+<td>Charge Status</td>
+<td style="text-align: right;">10 from left</td>
+<td>NCHG</td>
+<td>NCHG</td>
+</tr>
+<tr>
+<td>Boot / Reset</td>
+<td style="text-align: right;">11 from left</td>
+<td>NRST</td>
+<td>NRST</td>
+</tr>
+<tr>
+<td>Boot / Reset</td>
+<td style="text-align: right;">12 from left</td>
+<td>BOOT</td>
+<td>BOOT</td>
+</tr>
+<tr>
+<td>Power</td>
+<td style="text-align: right;">13 from left</td>
+<td>VIO</td>
+<td>VIO</td>
+</tr>
+<tr>
+<td>Power</td>
+<td style="text-align: right;">14 from left</td>
+<td>VMAIN</td>
+<td>VMAIN</td>
+</tr>
+<tr>
+<td>USB Power</td>
+<td style="text-align: right;">15 from left</td>
+<td>VUSB</td>
+<td>VUSB</td>
+</tr>
+<tr>
+<td>Battery Power</td>
+<td style="text-align: right;">16 from left</td>
+<td>VBAT</td>
+<td>VBAT</td>
 </tr>
 </tbody>
 </table>
-<h3>Starnote Support Notes</h3>
+<h2>LIPO Battery Connector</h2>
+<p>Pin positions are transcribed by visible orientation because explicit pin numbers are not visible.</p>
+<h3>LIPO Battery Connector — Pin Mapping</h3>
 <table>
 <thead>
 <tr>
-<th>Item</th>
-<th>Note</th>
+<th>Group</th>
+<th>Pin</th>
+<th>Name</th>
+<th>Net/Signal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>OBJ2</td>
-<td>Pin 1 is connected to GND.</td>
+<td>Battery Power</td>
+<td>Upper visible terminal</td>
+<td>-</td>
+<td>Battery negative / <code>-</code></td>
 </tr>
 <tr>
-<td>ASS2</td>
-<td>Mechanical support/knob shown; no electrical net shown.</td>
+<td>Battery Power</td>
+<td>Lower visible terminal</td>
+<td>+</td>
+<td>Battery positive / <code>+</code></td>
 </tr>
 </tbody>
 </table>
-<h2>Page 7</h2>
-<h2>PCB Silkscreen / Board Identification</h2>
-<h3>Visible Title and Branding Notes</h3>
+<h2>QWIIC Connector</h2>
 <ul>
-<li><code>STARNOTE</code></li>
-<li><code>NOTECARD</code></li>
-<li><code>NOTECARRIER-XS</code></li>
-<li><code>v1.2</code></li>
-<li><code>blues</code></li>
-<li><code>QWIIC</code></li>
-<li><code>LIPO</code></li>
-<li><code>ESLOV</code></li>
+<li>Visible marking: <code>QWIIC</code>.</li>
+<li>Pin labels are not readable in the image.</li>
 </ul>
-<h2>Visible Components / Connectors</h2>
-<table>
-<thead>
-<tr>
-<th>Reference</th>
-<th>Value/Part</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>QWIIC</td>
-<td>QWIIC connector, pin labels not visible</td>
-</tr>
-<tr>
-<td>LIPO</td>
-<td>LIPO connector, <code>+</code> and <code>-</code> polarity markings visible</td>
-</tr>
-<tr>
-<td>ESLOV</td>
-<td>ESLOV connector, pin labels not visible</td>
-</tr>
-<tr>
-<td>STARNOTE connector area</td>
-<td>Large board-to-board connector area labeled <code>STARNOTE</code>; individual pin labels not visible</td>
-</tr>
-<tr>
-<td>NOTECARD connector area</td>
-<td>Large board-to-board connector area labeled <code>NOTECARD</code>; individual connector pin labels not visible</td>
-</tr>
-<tr>
-<td>Upper horizontal header</td>
-<td>16-position header with visible silkscreen signal labels</td>
-</tr>
-<tr>
-<td>Lower horizontal header</td>
-<td>Multi-position header with visible silkscreen signal labels</td>
-</tr>
-<tr>
-<td>Top 4-position header</td>
-<td>4-position header; pin labels not visible</td>
-</tr>
-<tr>
-<td>USB connector</td>
-<td>USB connector visible; pin labels not visible</td>
-</tr>
-</tbody>
-</table>
-<h2>Upper Horizontal Header Pin Mapping</h2>
-<h3>Upper Horizontal Header</h3>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 1</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 2</td>
-<td>SDA</td>
-<td>SDA</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 3</td>
-<td>SCL</td>
-<td>SCL</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 4</td>
-<td>RX</td>
-<td>RX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 5</td>
-<td>TX</td>
-<td>TX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 6</td>
-<td>RTX</td>
-<td>RTX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 7</td>
-<td>CTX</td>
-<td>CTX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 8</td>
-<td>ATTN</td>
-<td>ATTN</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 9</td>
-<td>AUX1</td>
-<td>AUX1</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 10</td>
-<td>AUX2</td>
-<td>AUX2</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 11</td>
-<td>AUX3</td>
-<td>AUX3</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 12</td>
-<td>AUX4</td>
-<td>AUX4</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 13</td>
-<td>AUX_EN</td>
-<td>AUX_EN</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 14</td>
-<td>AUX_RX</td>
-<td>AUX_RX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 15</td>
-<td>AUX_TX</td>
-<td>AUX_TX</td>
-</tr>
-<tr>
-<td>Upper header</td>
-<td>left-to-right position 16</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-</tbody>
-</table>
-<h2>Lower Horizontal Header Pin Mapping</h2>
-<h3>Lower Horizontal Header</h3>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 1</td>
-<td>GND</td>
-<td>GND</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 2</td>
-<td>RX</td>
-<td>RX</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 3</td>
-<td>TX</td>
-<td>TX</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 4</td>
-<td>BOOT</td>
-<td>BOOT</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 5</td>
-<td>NRST</td>
-<td>NRST</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 6</td>
-<td>ALT DFU</td>
-<td>ALT DFU</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 7</td>
-<td>IDLE</td>
-<td>IDLE</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 8</td>
-<td>VGPS_IN</td>
-<td>VGPS_IN</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 9</td>
-<td>VGPS_OUT</td>
-<td>VGPS_OUT</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 10</td>
-<td>EN</td>
-<td>EN</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 11</td>
-<td>NCHG</td>
-<td>NCHG</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 12</td>
-<td>NRST</td>
-<td>NRST</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 13</td>
-<td>BOOT</td>
-<td>BOOT</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 14</td>
-<td>VIO</td>
-<td>VIO</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 15</td>
-<td>VMAIN</td>
-<td>VMAIN</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 16</td>
-<td>VUSB</td>
-<td>VUSB</td>
-</tr>
-<tr>
-<td>Lower header</td>
-<td>left-to-right position 17</td>
-<td>VBAT</td>
-<td>VBAT</td>
-</tr>
-</tbody>
-</table>
-<h2>LIPO Connector Pin Mapping</h2>
-<h3>LIPO Connector</h3>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>LIPO power</td>
-<td>upper visible pin</td>
-<td>-</td>
-<td>-</td>
-</tr>
-<tr>
-<td>LIPO power</td>
-<td>lower visible pin</td>
-<td>+</td>
-<td>+</td>
-</tr>
-</tbody>
-</table>
+<h2>ESLOV Connector</h2>
+<ul>
+<li>Visible marking: <code>ESLOV</code>.</li>
+<li>Pin labels are not readable in the image.</li>
+</ul>
+<h2>USB-C Connector</h2>
+<ul>
+<li>USB-C connector is visible.</li>
+<li>Pin labels are not readable in the image.</li>
+</ul>
+<h2>STARNOTE Section</h2>
+<ul>
+<li>Visible marking: <code>STARNOTE</code>.</li>
+<li>Large connector/socket area is visible.</li>
+<li>Individual pin names or pin numbers are not readable in the image.</li>
+</ul>
+<h2>NOTECARD Section</h2>
+<ul>
+<li>Visible marking: <code>NOTECARD</code>.</li>
+<li>Large connector/socket area is visible.</li>
+<li>Individual pin names or pin numbers are not readable in the image.</li>
+</ul>
 <h2>Named Nets / Signals Visible</h2>
 <table>
 <thead>
@@ -4098,7 +4078,10 @@
 <td>NRST</td>
 </tr>
 <tr>
-<td>ALT DFU</td>
+<td>ALT</td>
+</tr>
+<tr>
+<td>DFU</td>
 </tr>
 <tr>
 <td>IDLE</td>
@@ -4128,21 +4111,16 @@
 <td>VBAT</td>
 </tr>
 <tr>
-<td>+</td>
+<td>LIPO <code>+</code></td>
 </tr>
 <tr>
-<td>-</td>
+<td>LIPO <code>-</code></td>
 </tr>
 </tbody>
 </table>
 <h2>Page 8</h2>
-<h2>Page Notes</h2>
-<ul>
-<li>Source appears to be a PCB layout/render view, not a schematic sheet.</li>
-<li>No title block or schematic title-block notes are visible.</li>
-<li>No component reference designators are readable in the image.</li>
-</ul>
-<h2>Components Visible</h2>
+<h2>PCB View / Board Pin Headers</h2>
+<h3>Components</h3>
 <table>
 <thead>
 <tr>
@@ -4152,324 +4130,261 @@
 </thead>
 <tbody>
 <tr>
-<td>Reference not visible; top long header</td>
-<td>16-pin through-hole header; labels visible on silkscreen</td>
+<td>Reference not visible</td>
+<td>Top 16-pin through-hole header</td>
 </tr>
 <tr>
-<td>Reference not visible; bottom long header</td>
-<td>16-pin through-hole header; labels visible on silkscreen</td>
+<td>Reference not visible</td>
+<td>Bottom 16-pin through-hole header</td>
 </tr>
 <tr>
-<td>Reference not visible; top small header</td>
-<td>4-pin through-hole header; no pin labels visible</td>
+<td>Reference not visible</td>
+<td>MicroSD card connector, partially visible</td>
 </tr>
 <tr>
-<td>Reference not visible; right-side connector</td>
-<td>USB connector; exact type/part not readable</td>
+<td>Reference not visible</td>
+<td>Inductor marked <code>C 777</code></td>
 </tr>
 <tr>
-<td>Reference not visible; inductor</td>
-<td>Inductor with visible top marking <code>777</code></td>
-</tr>
-<tr>
-<td>Reference not visible; IC</td>
-<td>Small IC near power circuitry; part marking/reference not readable</td>
-</tr>
-<tr>
-<td>Reference not visible; IC</td>
-<td>Small IC near AUX signals; part marking/reference not readable</td>
+<td>Reference not visible</td>
+<td>Small IC, reference and part number not visible</td>
 </tr>
 </tbody>
 </table>
-<h2>Top Auxiliary / Interface Header</h2>
-<h3>Reference not visible; top long 16-pin header</h3>
-<p>Pin numbers are not printed/readable. Rows are listed left-to-right as viewed in the image.</p>
+<h2>Top 16-Pin Header</h2>
+<h3>Pin Mapping — Top Header, left to right as shown</h3>
 <table>
 <thead>
 <tr>
 <th>Group</th>
-<th>Pin</th>
+<th style="text-align: right;">Pin</th>
 <th>Name</th>
 <th>Net/Signal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 1</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 1, leftmost</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 2</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 2</td>
 <td>AUX_TX</td>
 <td>AUX_TX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 3</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 3</td>
 <td>AUX_RX</td>
 <td>AUX_RX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 4</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 4</td>
 <td>AUX_EN</td>
 <td>AUX_EN</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 5</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 5</td>
 <td>AUX4</td>
 <td>AUX4</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 6</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 6</td>
 <td>AUX3</td>
 <td>AUX3</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 7</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 7</td>
 <td>AUX2</td>
 <td>AUX2</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 8</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 8</td>
 <td>AUX1</td>
 <td>AUX1</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 9</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 9</td>
 <td>ATTN</td>
 <td>ATTN</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 10</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 10</td>
 <td>CTX</td>
 <td>CTX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 11</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 11</td>
 <td>RTX</td>
 <td>RTX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 12</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 12</td>
 <td>TX</td>
 <td>TX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 13</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 13</td>
 <td>RX</td>
 <td>RX</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 14</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 14</td>
 <td>SCL</td>
 <td>SCL</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 15</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 15</td>
 <td>SDA</td>
 <td>SDA</td>
 </tr>
 <tr>
-<td>Top auxiliary header</td>
-<td>Left-to-right position 16</td>
+<td>Top Header</td>
+<td style="text-align: right;">Position 16, rightmost</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h2>Bottom Power / Control / GPS / UART Header</h2>
-<h3>Reference not visible; bottom long 16-pin header</h3>
-<p>Pin numbers are not printed/readable. Rows are listed left-to-right as viewed in the image.</p>
+<h2>Bottom 16-Pin Header</h2>
+<h3>Pin Mapping — Bottom Header, left to right as shown</h3>
 <table>
 <thead>
 <tr>
 <th>Group</th>
-<th>Pin</th>
+<th style="text-align: right;">Pin</th>
 <th>Name</th>
 <th>Net/Signal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 1</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 1, leftmost</td>
 <td>VBAT</td>
 <td>VBAT</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 2</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 2</td>
 <td>VUSB</td>
 <td>VUSB</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 3</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 3</td>
 <td>VMAIN</td>
 <td>VMAIN</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 4</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 4</td>
 <td>UIO</td>
 <td>UIO</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 5</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 5</td>
 <td>BOOT</td>
 <td>BOOT</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 6</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 6</td>
 <td>NRST</td>
 <td>NRST</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 7</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 7</td>
 <td>NCHG</td>
 <td>NCHG</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 8</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 8</td>
 <td>EN</td>
 <td>EN</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 9</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 9</td>
 <td>VGPS_OUT</td>
 <td>VGPS_OUT</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 10</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 10</td>
 <td>VGPS_IN</td>
 <td>VGPS_IN</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 11</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 11</td>
 <td>IDLE</td>
 <td>IDLE</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 12</td>
-<td>ALT</td>
-<td>ALT</td>
-</tr>
-<tr>
-<td>Bottom header</td>
-<td>Left-to-right position 13</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 12</td>
 <td>NRST</td>
 <td>NRST</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 14</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 13</td>
 <td>BOOT</td>
 <td>BOOT</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 15</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 14</td>
 <td>TX</td>
 <td>TX</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Left-to-right position 16</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 15</td>
 <td>RX</td>
 <td>RX</td>
 </tr>
 <tr>
-<td>Bottom header</td>
-<td>Right-side adjacent label</td>
+<td>Bottom Header</td>
+<td style="text-align: right;">Position 16, rightmost</td>
 <td>GND</td>
 <td>GND</td>
 </tr>
 </tbody>
 </table>
-<h2>Top Small Header</h2>
-<h3>Reference not visible; top small 4-pin header</h3>
-<p>No pin labels or pin numbers are readable.</p>
+<h3>Bottom Header Notes</h3>
 <table>
 <thead>
 <tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
+<th>Note</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Top small header</td>
-<td>Pin not readable</td>
-<td>Not readable</td>
-<td>Not readable</td>
-</tr>
-<tr>
-<td>Top small header</td>
-<td>Pin not readable</td>
-<td>Not readable</td>
-<td>Not readable</td>
-</tr>
-<tr>
-<td>Top small header</td>
-<td>Pin not readable</td>
-<td>Not readable</td>
-<td>Not readable</td>
-</tr>
-<tr>
-<td>Top small header</td>
-<td>Pin not readable</td>
-<td>Not readable</td>
-<td>Not readable</td>
+<td>Text <code>ALT DFU</code> appears above a bracket near the <code>IDLE</code>, <code>NRST</code>, and <code>BOOT</code> signals.</td>
 </tr>
 </tbody>
 </table>
-<h2>USB Connector Area</h2>
-<h3>Reference not visible; right-side USB connector</h3>
-<p>No pin labels or pin numbers are readable for the USB connector.</p>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Pin</th>
-<th>Name</th>
-<th>Net/Signal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>USB connector</td>
-<td>Pin not readable</td>
-<td>Not readable</td>
-<td>Not readable</td>
-</tr>
-</tbody>
-</table>
-<h2>Named Nets / Signals Readable</h2>
+<h2>Named Nets / Signals Visible</h2>
 <table>
 <thead>
 <tr>
@@ -4478,43 +4393,58 @@
 </thead>
 <tbody>
 <tr>
-<td>GND</td>
-</tr>
-<tr>
-<td>AUX_TX</td>
-</tr>
-<tr>
-<td>AUX_RX</td>
-</tr>
-<tr>
-<td>AUX_EN</td>
-</tr>
-<tr>
-<td>AUX4</td>
-</tr>
-<tr>
-<td>AUX3</td>
-</tr>
-<tr>
-<td>AUX2</td>
-</tr>
-<tr>
-<td>AUX1</td>
+<td>ALT DFU</td>
 </tr>
 <tr>
 <td>ATTN</td>
 </tr>
 <tr>
+<td>AUX1</td>
+</tr>
+<tr>
+<td>AUX2</td>
+</tr>
+<tr>
+<td>AUX3</td>
+</tr>
+<tr>
+<td>AUX4</td>
+</tr>
+<tr>
+<td>AUX_EN</td>
+</tr>
+<tr>
+<td>AUX_RX</td>
+</tr>
+<tr>
+<td>AUX_TX</td>
+</tr>
+<tr>
+<td>BOOT</td>
+</tr>
+<tr>
 <td>CTX</td>
 </tr>
 <tr>
-<td>RTX</td>
+<td>EN</td>
 </tr>
 <tr>
-<td>TX</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>IDLE</td>
+</tr>
+<tr>
+<td>NCHG</td>
+</tr>
+<tr>
+<td>NRST</td>
 </tr>
 <tr>
 <td>RX</td>
+</tr>
+<tr>
+<td>RTX</td>
 </tr>
 <tr>
 <td>SCL</td>
@@ -4523,43 +4453,25 @@
 <td>SDA</td>
 </tr>
 <tr>
-<td>VBAT</td>
-</tr>
-<tr>
-<td>VUSB</td>
-</tr>
-<tr>
-<td>VMAIN</td>
+<td>TX</td>
 </tr>
 <tr>
 <td>UIO</td>
 </tr>
 <tr>
-<td>BOOT</td>
-</tr>
-<tr>
-<td>NRST</td>
-</tr>
-<tr>
-<td>NCHG</td>
-</tr>
-<tr>
-<td>EN</td>
-</tr>
-<tr>
-<td>VGPS_OUT</td>
+<td>VBAT</td>
 </tr>
 <tr>
 <td>VGPS_IN</td>
 </tr>
 <tr>
-<td>IDLE</td>
+<td>VGPS_OUT</td>
 </tr>
 <tr>
-<td>ALT</td>
+<td>VMAIN</td>
 </tr>
 <tr>
-<td>DFU</td>
+<td>VUSB</td>
 </tr>
 </tbody>
 </table>
